@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kết Luận | Đức Tin và Người Ngoài Cuộc</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Noto+Serif:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600&family=Cinzel:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        tailwind.config = {
+            theme: { extend: { colors: { parchment: '#F9F7F2', crimson: '#781D1D', gold: '#C5A059', charcoal: '#333333', cream: '#FAF8F3' }, fontFamily: { 'serif': ['Noto Serif', 'serif'], 'display': ['Cinzel', 'serif'], 'heading': ['Playfair Display', 'serif'], 'sans': ['Be Vietnam Pro', 'Inter', 'sans-serif'], 'vietnamese': ['Be Vietnam Pro', 'sans-serif'] } } }
+        }
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+</head>
+
+<body class="font-sans text-charcoal">
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar fixed top-0 left-0 right-0 z-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex items-center justify-between h-16">
+                <a href="index.html" class="flex items-center gap-2"><span class="text-gold text-2xl">✝</span><span
+                        class="font-heading text-crimson font-bold hidden sm:inline">Đức Tin & Người Ngoài
+                        Cuộc</span></a>
+                <div class="hidden md:flex items-center gap-6">
+                    <a href="dan-nhap.html" class="nav-link text-sm font-medium">Dẫn Nhập</a>
+                    <a href="kinh-thanh.html" class="nav-link text-sm font-medium">Kinh Thánh</a>
+                    <a href="viet-nam.html" class="nav-link text-sm font-medium">Việt Nam</a>
+                    <a href="loai-tru.html" class="nav-link text-sm font-medium">Loại Trừ</a>
+                    <a href="gap-go.html" class="nav-link text-sm font-medium">Gặp Gỡ</a>
+                    <a href="ket-luan.html" class="nav-link active text-sm font-medium">Kết Luận</a>
+                </div>
+                <button id="mobileMenuToggle" class="md:hidden p-2 text-crimson"><svg class="w-6 h-6" fill="none"
+                        stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16M4 18h16" />
+                    </svg></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenuOverlay" class="mobile-menu-overlay"></div>
+    <div id="mobileMenu" class="mobile-menu p-6">
+        <div class="flex items-center justify-between mb-8">
+            <div class="flex items-center gap-2">
+                <span class="text-gold text-xl">✝</span>
+                <span class="font-heading text-crimson font-bold text-lg">Đức Tin & Người Ngoài Cuộc</span>
+            </div>
+            <button id="mobileMenuClose" class="p-2 text-charcoal hover:text-crimson">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                </svg>
+            </button>
+        </div>
+        <nav class="space-y-4">
+            <a href="dan-nhap.html" class="block py-2 text-charcoal hover:text-crimson font-medium">Dẫn Nhập</a>
+            <a href="kinh-thanh.html" class="block py-2 text-charcoal hover:text-crimson font-medium">Kinh Thánh</a>
+            <a href="viet-nam.html" class="block py-2 text-charcoal hover:text-crimson font-medium">Việt Nam</a>
+            <a href="loai-tru.html" class="block py-2 text-charcoal hover:text-crimson font-medium">Loại Trừ</a>
+            <a href="gap-go.html" class="block py-2 text-charcoal hover:text-crimson font-medium">Gặp Gỡ</a>
+            <a href="ket-luan.html" class="block py-2 text-crimson font-medium">Kết Luận</a>
+        </nav>
+    </div>
+
+    <!-- Page Header -->
+    <header class="pt-24 pb-12 px-6 bg-gradient-to-b from-cream to-parchment">
+        <div class="max-w-4xl mx-auto text-center">
+
+            <h1 class="font-heading text-4xl md:text-5xl text-crimson mb-4"
+                style="font-family: 'Playfair Display', serif;">Kết Luận</h1>
+            <p class="text-charcoal/70 font-serif italic">Tổng Hợp và Khung Hành Động Cho Sứ Vụ "Gặp Gỡ"</p>
+        </div>
+    </header>
+
+    <!-- Content with Sidebar -->
+    <main class="px-6 py-12">
+        <div class="content-with-sidebar">
+            <!-- Sidebar TOC -->
+            <aside class="hidden lg:block">
+                <nav class="content-sidebar-toc bg-white/50 rounded-xl p-4">
+                    <h4 class="font-display text-sm text-crimson mb-4 uppercase tracking-wide">Nội Dung</h4>
+                    <a href="#tong-hop" class="active">Tổng hợp</a>
+                    <a href="#khung-hanh-dong">Khung hành động</a>
+                    <a href="#loi-keu-goi">Lời kêu gọi</a>
+                    <a href="#tham-khao">Tài liệu tham khảo</a>
+                </nav>
+            </aside>
+
+            <!-- Main Content -->
+            <article class="prose-academic max-w-none">
+                <p class="drop-cap leading-relaxed mb-6 text-lg">
+                    Qua năm phần của báo cáo nghiên cứu, chúng ta đã đi từ nền tảng Kinh Thánh, qua bối cảnh Việt Nam đa
+                    tôn giáo, phân tích các hình thức loại trừ, đến linh đạo gặp gỡ. Giờ là lúc tổng kết những điểm
+                    chính và đề xuất một khung hành động cụ thể.
+                </p>
+
+                <section id="tong-hop">
+                    <h2 class="font-display text-2xl text-crimson mt-8 mb-6">Tổng Quan: Từ Đức Tin Đến Hành Động Cụ Thể
+                    </h2>
+                    <p class="leading-relaxed mb-8 text-charcoal/80">
+                        Hành trình nghiên cứu qua bốn phần trước đã dẫn chúng ta đến một kết luận không thể chối cãi:
+                        <strong>Yêu thương không chỉ là cảm xúc, mà là một khoa học của hành động</strong> có bằng
+                        chứng thần học, xã hội và tâm lý học vững chắc.
+                    </p>
+
+                    <div class="grid md:grid-cols-2 gap-6 mb-10">
+                        <!-- Phần I -->
+                        <div
+                            class="bg-gradient-to-br from-crimson/5 to-white p-6 rounded-xl border border-crimson/10 shadow-sm hover:shadow-md transition">
+                            <h4 class="font-display font-bold text-crimson mb-3 flex items-center gap-2">
+                                <span
+                                    class="bg-crimson text-white w-6 h-6 rounded-full flex items-center justify-center text-xs">I</span>
+                                Mệnh Lệnh Thần Học
+                            </h4>
+                            <p class="text-sm font-serif italic mb-3">"Đức tin không việc làm là đức tin chết" (Gc 2,17)
+                            </p>
+                            <ul class="text-sm space-y-2 text-charcoal/80">
+                                <li>• <strong>Bản chất tình yêu:</strong> Thánh Thomas Aquinas định nghĩa yêu là
+                                    <em>hành động</em> ý chí muốn điều tốt cho người khác.
+                                </li>
+                                <li>• <strong>Minh chứng:</strong> Người có đức tin thực hành đóng góp từ thiện
+                                    <strong>gấp 5 lần</strong> (UK) và quyên góp cao hơn <strong>75%</strong> (US).
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Phần II -->
+                        <div
+                            class="bg-gradient-to-br from-gold/5 to-white p-6 rounded-xl border border-gold/10 shadow-sm hover:shadow-md transition">
+                            <h4 class="font-display font-bold text-gold mb-3 flex items-center gap-2">
+                                <span
+                                    class="bg-gold text-white w-6 h-6 rounded-full flex items-center justify-center text-xs">II</span>
+                                Chứng Tá Tại Việt Nam
+                            </h4>
+                            <p class="text-sm font-serif italic mb-3">"Ngôn ngữ chung nhất là bác ái"</p>
+                            <ul class="text-sm space-y-2 text-charcoal/80">
+                                <li>• <strong>Hành động thay lời nói:</strong> <strong>635</strong> cơ sở bác ái,
+                                    <strong>1,500</strong> trường mầm non và <strong>144</strong> phòng khám phục vụ
+                                    không phân biệt tôn giáo.
+                                </li>
+                                <li>• <strong>Kết quả:</strong> Sự tăng trưởng <strong>+1 triệu tín hữu</strong> là hoa
+                                    trái của tình yêu được cụ thể hóa này.</li>
+                            </ul>
+                        </div>
+
+                        <!-- Phần III -->
+                        <div
+                            class="bg-gradient-to-br from-charcoal/5 to-white p-6 rounded-xl border border-charcoal/10 shadow-sm hover:shadow-md transition">
+                            <h4 class="font-display font-bold text-charcoal mb-3 flex items-center gap-2">
+                                <span
+                                    class="bg-charcoal text-white w-6 h-6 rounded-full flex items-center justify-center text-xs">III</span>
+                                Cái Giá Của Sự Loại Trừ
+                            </h4>
+                            <p class="text-sm font-serif italic mb-3">Hậu quả không chỉ là cảm giác</p>
+                            <ul class="text-sm space-y-2 text-charcoal/80">
+                                <li>• <strong>Tổn thương thật:</strong> Khoa học chứng minh phân biệt đối xử gây lo âu,
+                                    trầm cảm và PTSD.</li>
+                                <li>• <strong>Thực trạng:</strong> <strong>27%</strong> học sinh (Úc) bị phân biệt;
+                                    <strong>183</strong> quốc gia có sách nhiễu tôn giáo. Sự thờ ơ tạo ra những vết
+                                    thương tâm lý sâu sắc.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Phần IV -->
+                        <div
+                            class="bg-gradient-to-br from-green-50 to-white p-6 rounded-xl border border-green-100 shadow-sm hover:shadow-md transition">
+                            <h4 class="font-display font-bold text-green-700 mb-3 flex items-center gap-2">
+                                <span
+                                    class="bg-green-700 text-white w-6 h-6 rounded-full flex items-center justify-center text-xs">IV</span>
+                                Sức Mạnh Chữa Lành
+                            </h4>
+                            <p class="text-sm font-serif italic mb-3">"Helper's High" & Giáo hội hoàn vũ</p>
+                            <ul class="text-sm space-y-2 text-charcoal/80">
+                                <li>• <strong>Cơ chế sinh học:</strong> Não bộ con người được thiết kế để yêu thương
+                                    (tiết Oxytocin/Dopamine khi giúp đỡ).</li>
+                                <li>• <strong>Quy mô toàn cầu:</strong> Mạng lưới <strong>5,377</strong> bệnh viện Công
+                                    giáo là câu trả lời mang tính hệ thống cho văn hóa loại trừ.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="khung-hanh-dong">
+                    <h2 class="font-display text-2xl text-crimson mt-12 mb-6">Khung Hành Động Cho Sứ Vụ "Gặp Gỡ"</h2>
+
+                    <p class="leading-relaxed mb-6">
+                        Dựa trên các phân tích ở trên, chúng tôi đề xuất một khung hành động ba cấp độ: <strong>Cá
+                            nhân</strong>, <strong>Cộng đoàn</strong>, và <strong>Cấu trúc</strong>.
+                    </p>
+
+                    <!-- Motivational Quote -->
+                    <div class="bg-gradient-to-r from-gold/10 to-crimson/10 p-4 rounded-xl mb-6 text-center">
+                        <p class="font-serif italic text-charcoal/80">"Hành trình ngàn dặm bắt đầu từ một bước chân" —
+                            <span class="text-crimson">Lão Tử</span>
+                        </p>
+                    </div>
+
+                    <!-- Progress Tracker -->
+                    <div id="actionProgressContainer" class="bg-white rounded-xl shadow-lg p-6 mb-6">
+                        <div class="flex items-center justify-between mb-3">
+                            <h4 class="font-serif font-semibold text-charcoal">📊 Tiến Độ Cam Kết Của Bạn</h4>
+                            <span id="actionProgressText" class="text-sm font-bold text-crimson">0 / 11</span>
+                        </div>
+                        <div class="w-full bg-charcoal/10 rounded-full h-4 overflow-hidden">
+                            <div id="actionProgressBar"
+                                class="bg-gradient-to-r from-crimson to-gold h-full rounded-full transition-all duration-500 ease-out"
+                                style="width: 0%"></div>
+                        </div>
+                        <p id="actionProgressMessage" class="text-xs text-charcoal/60 mt-2 text-center">Hãy bắt đầu hành
+                            trình gặp gỡ của bạn!</p>
+                    </div>
+
+                    <!-- Action Checklist -->
+                    <div id="actionChecklist" class="bg-white rounded-xl shadow-lg overflow-hidden mb-6">
+                        <div class="bg-crimson text-white px-6 py-4 flex items-center justify-between">
+                            <h4 class="font-serif text-lg">✅ Bảng Kiểm Hành Động</h4>
+                            <button id="resetChecklist"
+                                class="text-xs bg-white/20 hover:bg-white/30 px-3 py-1 rounded-lg transition">🔄 Làm
+                                mới</button>
+                        </div>
+                        <div class="p-6">
+                            <h5 class="font-serif font-semibold text-crimson mb-3">👤 Cấp độ Cá nhân</h5>
+                            <div class="space-y-3 mb-6">
+                                <label
+                                    class="action-item flex items-start gap-3 cursor-pointer p-2 rounded-lg hover:bg-cream transition">
+                                    <input type="checkbox" data-action="pray"
+                                        class="action-checkbox mt-1 w-5 h-5 text-crimson rounded border-gold focus:ring-gold">
+                                    <div>
+                                        <span class="text-sm font-medium">Cầu nguyện mỗi ngày cho người "khác
+                                            biệt"</span>
+                                        <p class="text-xs text-charcoal/60 mt-1">💡 Chỉ cần 1 phút mỗi ngày có thể thay
+                                            đổi cả thế giới quan của bạn</p>
+                                    </div>
+                                </label>
+                                <label
+                                    class="action-item flex items-start gap-3 cursor-pointer p-2 rounded-lg hover:bg-cream transition">
+                                    <input type="checkbox" data-action="meet"
+                                        class="action-checkbox mt-1 w-5 h-5 text-crimson rounded border-gold focus:ring-gold">
+                                    <div>
+                                        <span class="text-sm font-medium">Gặp gỡ ít nhất 1 người khác tôn giáo mỗi
+                                            tháng</span>
+                                        <p class="text-xs text-charcoal/60 mt-1">💡 Nghiên cứu cho thấy tiếp xúc trực
+                                            tiếp giảm định kiến 50%</p>
+                                    </div>
+                                </label>
+                                <label
+                                    class="action-item flex items-start gap-3 cursor-pointer p-2 rounded-lg hover:bg-cream transition">
+                                    <input type="checkbox" data-action="read"
+                                        class="action-checkbox mt-1 w-5 h-5 text-crimson rounded border-gold focus:ring-gold">
+                                    <div>
+                                        <span class="text-sm font-medium">Đọc 1 bài viết từ nguồn khác quan điểm mỗi
+                                            tuần</span>
+                                        <p class="text-xs text-charcoal/60 mt-1">💡 Mở rộng góc nhìn giúp não bộ linh
+                                            hoạt hơn 23%</p>
+                                    </div>
+                                </label>
+                                <label
+                                    class="action-item flex items-start gap-3 cursor-pointer p-2 rounded-lg hover:bg-cream transition">
+                                    <input type="checkbox" data-action="examine"
+                                        class="action-checkbox mt-1 w-5 h-5 text-crimson rounded border-gold focus:ring-gold">
+                                    <div>
+                                        <span class="text-sm font-medium">Xét mình về định kiến cá nhân mỗi tối</span>
+                                        <p class="text-xs text-charcoal/60 mt-1">💡 Tự nhận thức là bước đầu của sự hoán
+                                            cải</p>
+                                    </div>
+                                </label>
+                            </div>
+
+                            <h5 class="font-serif font-semibold text-gold mb-3">🏠 Cấp độ Cộng đoàn</h5>
+                            <div class="space-y-3 mb-6">
+                                <label
+                                    class="action-item flex items-start gap-3 cursor-pointer p-2 rounded-lg hover:bg-cream transition">
+                                    <input type="checkbox" data-action="welcome"
+                                        class="action-checkbox mt-1 w-5 h-5 text-gold rounded border-gold focus:ring-gold">
+                                    <div>
+                                        <span class="text-sm font-medium">Thành lập/tham gia ban "Đón tiếp" người
+                                            mới</span>
+                                        <p class="text-xs text-charcoal/60 mt-1">💡 90% người rời bỏ giáo xứ nói họ
+                                            không cảm thấy được chào đón</p>
+                                    </div>
+                                </label>
+                                <label
+                                    class="action-item flex items-start gap-3 cursor-pointer p-2 rounded-lg hover:bg-cream transition">
+                                    <input type="checkbox" data-action="interfaith"
+                                        class="action-checkbox mt-1 w-5 h-5 text-gold rounded border-gold focus:ring-gold">
+                                    <div>
+                                        <span class="text-sm font-medium">Tổ chức "Gặp gỡ liên tôn" hàng năm</span>
+                                        <p class="text-xs text-charcoal/60 mt-1">💡 Việt Nam có 27% dân số theo tôn giáo
+                                            — cơ hội đối thoại rất lớn</p>
+                                    </div>
+                                </label>
+                                <label
+                                    class="action-item flex items-start gap-3 cursor-pointer p-2 rounded-lg hover:bg-cream transition">
+                                    <input type="checkbox" data-action="accompany"
+                                        class="action-checkbox mt-1 w-5 h-5 text-gold rounded border-gold focus:ring-gold">
+                                    <div>
+                                        <span class="text-sm font-medium">Xây dựng nhóm "Đồng hành" cho người bị loại
+                                            trừ</span>
+                                        <p class="text-xs text-charcoal/60 mt-1">💡 Người ly dị, người trẻ xa đạo cần
+                                            được lắng nghe hơn là phán xét</p>
+                                    </div>
+                                </label>
+                                <label
+                                    class="action-item flex items-start gap-3 cursor-pointer p-2 rounded-lg hover:bg-cream transition">
+                                    <input type="checkbox" data-action="synod"
+                                        class="action-checkbox mt-1 w-5 h-5 text-gold rounded border-gold focus:ring-gold">
+                                    <div>
+                                        <span class="text-sm font-medium">Tổ chức "Đàm đạo trong Thánh Thần" định
+                                            kỳ</span>
+                                        <p class="text-xs text-charcoal/60 mt-1">💡 Phương pháp Thượng Hội Đồng giúp mọi
+                                            tiếng nói được lắng nghe</p>
+                                    </div>
+                                </label>
+                            </div>
+
+                            <h5 class="font-serif font-semibold text-crimson mb-3">🏛️ Cấp độ Cấu trúc</h5>
+                            <div class="space-y-3">
+                                <label
+                                    class="action-item flex items-start gap-3 cursor-pointer p-2 rounded-lg hover:bg-cream transition">
+                                    <input type="checkbox" data-action="office"
+                                        class="action-checkbox mt-1 w-5 h-5 text-crimson rounded border-gold focus:ring-gold">
+                                    <div>
+                                        <span class="text-sm font-medium">Đề xuất giáo phận có văn phòng "Đối thoại liên
+                                            tôn"</span>
+                                        <p class="text-xs text-charcoal/60 mt-1">💡 Cấu trúc hỗ trợ giúp sứ mạng bền
+                                            vững</p>
+                                    </div>
+                                </label>
+                                <label
+                                    class="action-item flex items-start gap-3 cursor-pointer p-2 rounded-lg hover:bg-cream transition">
+                                    <input type="checkbox" data-action="training"
+                                        class="action-checkbox mt-1 w-5 h-5 text-crimson rounded border-gold focus:ring-gold">
+                                    <div>
+                                        <span class="text-sm font-medium">Xây dựng chương trình đào tạo về "Linh đạo gặp
+                                            gỡ"</span>
+                                        <p class="text-xs text-charcoal/60 mt-1">💡 Đầu tư vào giáo lý viên là đầu tư
+                                            vào tương lai</p>
+                                    </div>
+                                </label>
+                                <label
+                                    class="action-item flex items-start gap-3 cursor-pointer p-2 rounded-lg hover:bg-cream transition">
+                                    <input type="checkbox" data-action="media"
+                                        class="action-checkbox mt-1 w-5 h-5 text-crimson rounded border-gold focus:ring-gold">
+                                    <div>
+                                        <span class="text-sm font-medium">Thiết lập kênh truyền thông chống tin
+                                            giả</span>
+                                        <p class="text-xs text-charcoal/60 mt-1">💡 50% người dùng internet tiếp xúc tin
+                                            giả về tôn giáo</p>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Print Selected Actions Button -->
+                    <div class="text-center mt-8 mb-8">
+                        <button id="printChecklist"
+                            class="bg-gradient-to-r from-crimson to-crimson/90 text-white px-8 py-4 rounded-xl hover:from-crimson/90 hover:to-crimson transition-all inline-flex items-center gap-3 font-medium shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 text-lg">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
+                            </svg>
+                            In Danh Sách Cam Kết
+                        </button>
+                        <p class="text-sm text-charcoal/50 mt-3">Tích chọn các hành động bên trên, sau đó nhấn nút để in
+                        </p>
+                    </div>
+
+
+                </section>
+
+                <section id="loi-keu-goi">
+                    <h2 class="font-display text-2xl text-crimson mt-12 mb-6">Lời Kêu Gọi</h2>
+
+                    <div class="blockquote-scripture my-8 p-6 pl-8 rounded-r-lg italic font-serif text-xl text-center">
+                        "Không có người ngoài cuộc trong Vương quốc của Thiên Chúa, chỉ có những người anh em mà chúng
+                        ta chưa kịp nhận ra."
+                    </div>
+
+                    <p class="leading-relaxed mb-6">
+                        Sứ mạng của Giáo hội trong thế giới hậu hiện đại không phải là xây dựng những pháo đài để phòng
+                        thủ, mà là trở thành <strong>cầu nối</strong> nơi mọi người, dù khác biệt đến đâu, đều có thể
+                        tìm thấy một bàn tay chìa ra và một trái tim mở rộng.
+                    </p>
+
+                    <div class="bg-gradient-to-r from-crimson to-gold p-8 rounded-xl text-white text-center">
+                        <p class="font-serif text-xl mb-6">
+                            Bước đầu tiên của sứ vụ "Gặp gỡ" là gì?
+                        </p>
+                        <p class="text-lg opacity-90 mb-4">
+                            <strong>Mở cửa nhà mình và mở cửa lòng mình.</strong>
+                        </p>
+                        <a href="index.html"
+                            class="inline-block bg-white text-crimson px-6 py-3 rounded-lg font-medium hover:bg-cream transition">
+                            ← Quay về Trang Chủ
+                        </a>
+                    </div>
+                </section>
+
+                <!-- APA References -->
+                <section id="tham-khao" class="apa-references">
+                    <h3>📚 Tài Liệu Tham Khảo Tổng Hợp</h3>
+                    <div class="apa-reference-item">
+                        Agenzia Fides. (2023). <em>Church Statistics 2023</em>. Vatican: Congregation for the
+                        Evangelization of Peoples.
+                    </div>
+                    <div class="apa-reference-item">
+                        AsiaNews. (2019). <em>Vietnam: Catholic Church manages 635 social structures for all</em>.
+                        AsiaNews.it.
+                    </div>
+                    <div class="apa-reference-item">
+                        Francis. (2020). <em>Fratelli Tutti: On fraternity and social friendship</em>. Vatican Press.
+                    </div>
+                    <div class="apa-reference-item">
+                        Government Committee for Religious Affairs [GCRA]. (2023). <em>White Book on Religion in
+                            Vietnam</em>. Hanoi: GCRA.
+                    </div>
+                    <div class="apa-reference-item">
+                        Hội đồng Giám mục Việt Nam [HĐGMVN]. (2025). <em>Thư chung năm 2025: Sứ mạng loan báo Tin
+                            Mừng</em>. Hà Nội: HĐGMVN.
+                    </div>
+                    <div class="apa-reference-item">
+                        National Institutes of Health [NIH]. (2023). Prosocial behavior and psychological well-being.
+                    </div>
+                    <div class="apa-reference-item">
+                        Pew Research Center. (2021). <em>Global restrictions on religion</em>. Washington, DC.
+                    </div>
+                </section>
+
+                <!-- Navigation -->
+                <div class="flex justify-between items-center mt-12 pt-8 border-t border-gold/20">
+                    <a href="gap-go.html"
+                        class="flex items-center gap-2 text-charcoal/70 hover:text-crimson transition"><span>←</span>
+                        Phần IV: Gặp Gỡ</a>
+                    <a href="index.html"
+                        class="flex items-center gap-2 bg-crimson text-white px-5 py-2 rounded-lg hover:bg-crimson/90 transition">Trang
+                        Chủ <span>→</span></a>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-charcoal text-white py-12 mt-12">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <p class="font-serif text-lg md:text-xl italic text-white/90 leading-relaxed">
+                "Không có người ngoài cuộc trong Vương quốc của Thiên Chúa, chỉ có những người anh em mà chúng ta chưa
+                kịp nhận ra."
+            </p>
+            <div class="mt-8 pt-6 border-t border-white/10 text-sm text-white/60">
+                © 2026 | Đức Tin và Người Ngoài Cuộc
+            </div>
+        </div>
+    </footer>
+
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>

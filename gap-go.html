@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phần IV: Linh Đạo Gặp Gỡ | Đức Tin và Người Ngoài Cuộc</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Noto+Serif:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600&family=Cinzel:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        tailwind.config = {
+            theme: { extend: { colors: { parchment: '#F9F7F2', crimson: '#781D1D', gold: '#C5A059', charcoal: '#333333', cream: '#FAF8F3' }, fontFamily: { 'serif': ['Noto Serif', 'serif'], 'display': ['Cinzel', 'serif'], 'heading': ['Playfair Display', 'serif'], 'sans': ['Be Vietnam Pro', 'Inter', 'sans-serif'], 'vietnamese': ['Be Vietnam Pro', 'sans-serif'] } } }
+        }
+    </script>
+</head>
+
+<body class="font-sans text-charcoal">
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar fixed top-0 left-0 right-0 z-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex items-center justify-between h-16">
+                <a href="index.html" class="flex items-center gap-2"><span class="text-gold text-2xl">✝</span><span
+                        class="font-heading text-crimson font-bold hidden sm:inline">Đức Tin & Người Ngoài
+                        Cuộc</span></a>
+                <div class="hidden md:flex items-center gap-6">
+                    <a href="dan-nhap.html" class="nav-link text-sm font-medium">Dẫn Nhập</a>
+                    <a href="kinh-thanh.html" class="nav-link text-sm font-medium">Kinh Thánh</a>
+                    <a href="viet-nam.html" class="nav-link text-sm font-medium">Việt Nam</a>
+                    <a href="loai-tru.html" class="nav-link text-sm font-medium">Loại Trừ</a>
+                    <a href="gap-go.html" class="nav-link active text-sm font-medium">Gặp Gỡ</a>
+                    <a href="ket-luan.html" class="nav-link text-sm font-medium">Kết Luận</a>
+                </div>
+                <button id="mobileMenuToggle" class="md:hidden p-2 text-crimson"><svg class="w-6 h-6" fill="none"
+                        stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16M4 18h16" />
+                    </svg></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenuOverlay" class="mobile-menu-overlay"></div>
+    <div id="mobileMenu" class="mobile-menu p-6">
+        <div class="flex items-center justify-between mb-8">
+            <div class="flex items-center gap-2">
+                <span class="text-gold text-xl">✝</span>
+                <span class="font-heading text-crimson font-bold text-lg">Đức Tin & Người Ngoài Cuộc</span>
+            </div>
+            <button id="mobileMenuClose" class="p-2 text-charcoal hover:text-crimson">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                </svg>
+            </button>
+        </div>
+        <nav class="space-y-4">
+            <a href="dan-nhap.html" class="block py-2 text-charcoal hover:text-crimson font-medium">Dẫn Nhập</a>
+            <a href="kinh-thanh.html" class="block py-2 text-charcoal hover:text-crimson font-medium">Kinh Thánh</a>
+            <a href="viet-nam.html" class="block py-2 text-charcoal hover:text-crimson font-medium">Việt Nam</a>
+            <a href="loai-tru.html" class="block py-2 text-charcoal hover:text-crimson font-medium">Loại Trừ</a>
+            <a href="gap-go.html" class="block py-2 text-crimson font-medium">Gặp Gỡ</a>
+            <a href="ket-luan.html" class="block py-2 text-charcoal hover:text-crimson font-medium">Kết Luận</a>
+        </nav>
+    </div>
+
+    <!-- Page Header -->
+    <header class="pt-24 pb-12 px-6 bg-gradient-to-b from-cream to-parchment">
+        <div class="max-w-4xl mx-auto text-center">
+
+            <h1 class="font-heading text-4xl md:text-5xl text-crimson mb-4"
+                style="font-family: 'Playfair Display', serif;">Linh Đạo Gặp Gỡ</h1>
+            <p class="text-charcoal/70 font-serif italic">Hướng Tới Nền Văn Hóa Gặp Gỡ và Hòa Giải</p>
+        </div>
+    </header>
+
+    <!-- Content with Sidebar -->
+    <main class="px-6 py-12">
+        <div class="content-with-sidebar">
+            <!-- Sidebar TOC -->
+            <aside class="hidden lg:block">
+                <nav class="content-sidebar-toc bg-white/50 rounded-xl p-4">
+                    <h4 class="font-display text-sm text-crimson mb-4 uppercase tracking-wide">Nội Dung</h4>
+                    <a href="#van-hoa" class="active">4.1 Văn hóa gặp gỡ</a>
+                    <a href="#hoan-cai">4.2 Hoán cải sinh thái</a>
+                    <a href="#doi-thoai">4.3 Đối thoại trong Thánh Thần</a>
+                    <a href="#thuc-hanh">4.4 Thực hành cụ thể</a>
+                    <a href="#hanh-dong">4.5 Giáo hội hành động</a>
+                    <a href="#tham-khao">Tài liệu tham khảo</a>
+                </nav>
+            </aside>
+
+            <!-- Main Content -->
+            <article class="prose-academic max-w-none">
+                <p class="drop-cap leading-relaxed mb-6 text-lg">
+                    Sau khi phân tích các hình thức loại trừ, phần này trình bày một <strong>linh đạo của sự gặp
+                        gỡ</strong> một con đường thiêng liêng giúp Kitô hữu vượt qua các rào cản và trở nên những
+                    người kiến tạo cầu nối. Đây là trọng tâm trong giáo huấn của Đức Giáo Hoàng Phanxicô từ đầu triều
+                    đại của ngài.
+                </p>
+
+                <section id="van-hoa">
+                    <h2 class="font-display text-2xl text-crimson mt-12 mb-6 flex items-center gap-3">
+                        <span
+                            class="bg-crimson text-white w-10 h-10 rounded-full flex items-center justify-center text-lg">4.1</span>
+                        Văn Hóa Gặp Gỡ: Từ Nền Văn Minh Loại Trừ Đến Nền Văn Minh Tình Yêu
+                    </h2>
+
+                    <p class="leading-relaxed mb-6">
+                        Trong bài giảng đầu tiên sau khi đắc cử (2013), Đức Phanxicô đã đề cập đến khái niệm
+                        <strong>Văn hóa gặp gỡ</strong> (cultura del encuentro). Đây không phải là một slogan, mà là
+                        một lập trình mục vụ toàn diện, đi ngược lại với cái mà ngài gọi là "nền văn minh loại trừ"
+                        (Francis, 2013).
+                    </p>
+
+                    <div class="blockquote-scripture my-8 p-6 pl-8 rounded-r-lg italic font-serif text-lg">
+                        "Gặp gỡ không phải là 'chịu đựng' người khác, mà là chân thành tìm hiểu, lắng nghe, và cho phép
+                        bản thân bị biến đổi bởi cuộc gặp gỡ đó."
+                        <div class="text-sm text-gold mt-2 not-italic">Đức Giáo Hoàng Phanxicô</div>
+                    </div>
+
+                    <div class="grid md:grid-cols-3 gap-4 mb-8">
+                        <div class="bg-white p-5 rounded-xl shadow-lg text-center">
+                            <div class="text-3xl mb-2">👀</div>
+                            <h4 class="font-serif font-semibold text-crimson mb-2">Nhìn</h4>
+                            <p class="text-sm text-charcoal/70">Thấy người trước mặt như một con người, không phải như
+                                một nhãn mác hay vấn đề.</p>
+                        </div>
+                        <div class="bg-white p-5 rounded-xl shadow-lg text-center">
+                            <div class="text-3xl mb-2">👂</div>
+                            <h4 class="font-serif font-semibold text-gold mb-2">Nghe</h4>
+                            <p class="text-sm text-charcoal/70">Lắng nghe câu chuyện của họ, không vội phán xét hay đưa
+                                ra giải pháp.</p>
+                        </div>
+                        <div class="bg-white p-5 rounded-xl shadow-lg text-center">
+                            <div class="text-3xl mb-2">🤝</div>
+                            <h4 class="font-serif font-semibold text-crimson mb-2">Chạm</h4>
+                            <p class="text-sm text-charcoal/70">Đi vào mối quan hệ thực, chấp nhận rủi ro của sự gần
+                                gũi.</p>
+                        </div>
+                    </div>
+
+                    <h3 class="font-serif text-lg font-semibold text-charcoal mt-8 mb-4">Khoa học về tình yêu hành động
+                    </h3>
+
+                    <p class="leading-relaxed mb-6">
+                        Nghiên cứu tâm lý học xác nhận rằng <strong>tình yêu được thể hiện qua hành động</strong> có tác
+                        động sâu rộng hơn lời nói. Các hành vi vị tha (prosocial behavior) giúp đỡ, chia sẻ, tình
+                        nguyện không chỉ mang lại lợi ích cho người nhận mà còn cho người thực hiện.
+                    </p>
+
+                    <div class="grid md:grid-cols-2 gap-4 my-8">
+                        <div class="bg-gradient-to-br from-crimson/5 to-gold/5 p-5 rounded-xl border border-gold/20">
+                            <div class="text-3xl font-bold text-crimson mb-2">r = 0.396</div>
+                            <p class="text-sm text-charcoal/80"><strong>Mối tương quan dương</strong> giữa hành vi vị
+                                tha và hạnh phúc tâm lý (NIH, 2023)</p>
+                        </div>
+                        <div class="bg-gradient-to-br from-crimson/5 to-gold/5 p-5 rounded-xl border border-gold/20">
+                            <div class="text-3xl font-bold text-crimson mb-2">75.3%</div>
+                            <p class="text-sm text-charcoal/80">Người Việt Nam có <strong>hành vi vị tha cao</strong>
+                                trong đại dịch COVID-19 (ResearchGate, 2021)</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-gradient-to-br from-crimson/5 to-gold/5 p-6 rounded-xl border border-gold/20 mb-8">
+                        <h4 class="font-serif font-semibold text-crimson mb-3">🧠 Khoa học thần kinh của sự giúp đỡ</h4>
+                        <p class="leading-relaxed">
+                            Khi giúp đỡ người khác, não tiết ra <strong>oxytocin</strong> (hormone gắn kết),
+                            <strong>dopamine</strong> (khoái cảm), và <strong>serotonin</strong> (hạnh phúc). Hiện tượng
+                            này được gọi là <em>"Helper's High"</em> người tình nguyện thường xuyên có mức lo âu thấp
+                            hơn và ngủ ngon hơn (Psychology Today, 2024). Nghiên cứu còn cho thấy tình yêu có khả năng
+                            <strong>mở rộng ranh giới quan tâm xã hội</strong>, thúc đẩy hành vi vị tha đến cả những
+                            người xa lạ và tổ chức quốc tế (ResearchGate).
+                        </p>
+                    </div>
+                </section>
+
+                <section id="hoan-cai">
+                    <h2 class="font-display text-2xl text-crimson mt-12 mb-6 flex items-center gap-3">
+                        <span
+                            class="bg-gold text-white w-10 h-10 rounded-full flex items-center justify-center text-lg">4.2</span>
+                        Hoán Cải Sinh Thái: Mở Rộng Khái Niệm Anh Em
+                    </h2>
+
+                    <p class="leading-relaxed mb-6">
+                        Trong <em>Laudato Si'</em> (2015), Đức Phanxicô mở rộng khái niệm người ngoài cuộc đến
+                        <strong>toàn thể thụ tạo</strong>. Thiên nhiên bị xem như ngoài cuộc chỉ là tài nguyên để
+                        khai thác, không phải là ngôi nhà chung cần chăm sóc.
+                    </p>
+
+                    <div class="bg-gradient-to-br from-green-50 to-gold/10 p-6 rounded-xl border border-green-200 mb-8">
+                        <h4 class="font-serif font-semibold text-crimson mb-3">🌱 Hoán cải sinh thái toàn diện</h4>
+                        <ul class="text-sm space-y-2">
+                            <li>• <strong>Hoán cải cá nhân:</strong> Thay đổi lối sống tiêu thụ, giảm thiểu lãng phí
+                            </li>
+                            <li>• <strong>Hoán cải cộng đoàn:</strong> Giáo xứ xanh, năng lượng tái tạo, giảm nhựa
+                            </li>
+                            <li>• <strong>Hoán cải xã hội:</strong> Ủng hộ chính sách bảo vệ môi trường, đứng về phía
+                                người nghèo chịu hậu quả biến đổi khí hậu</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <section id="doi-thoai">
+                    <h2 class="font-display text-2xl text-crimson mt-12 mb-6 flex items-center gap-3">
+                        <span
+                            class="bg-crimson text-white w-10 h-10 rounded-full flex items-center justify-center text-lg">4.3</span>
+                        Đối Thoại Trong Thánh Thần
+                    </h2>
+
+                    <p class="leading-relaxed mb-6">
+                        Thượng Hội đồng về Tính Hiệp hành (2021-2024) đã đề xuất phương pháp <strong>"Đàm đạo trong
+                            Thánh Thần"</strong> (Conversation in the Spirit) như một nghệ thuật lắng nghe và phân định
+                        cộng đoàn. Phương pháp này bao gồm ba vòng: Chia sẻ → Lắng nghe → Phân định.
+                    </p>
+
+                    <div class="grid md:grid-cols-3 gap-4 mb-8">
+                        <div class="bg-cream p-5 rounded-xl border-t-4 border-crimson">
+                            <div class="text-gold font-display text-lg mb-2">Vòng 1</div>
+                            <h4 class="font-serif font-semibold text-crimson mb-2">Chia sẻ</h4>
+                            <p class="text-sm">Mỗi người chia sẻ kinh nghiệm cá nhân. Không tranh luận, không phản bác.
+                            </p>
+                        </div>
+                        <div class="bg-cream p-5 rounded-xl border-t-4 border-gold">
+                            <div class="text-gold font-display text-lg mb-2">Vòng 2</div>
+                            <h4 class="font-serif font-semibold text-gold mb-2">Lắng nghe</h4>
+                            <p class="text-sm">Thinh lặng để "nghe" điều Thánh Thần đang nói qua các chia sẻ. Chia sẻ
+                                điều "đọng lại".</p>
+                        </div>
+                        <div class="bg-cream p-5 rounded-xl border-t-4 border-crimson">
+                            <div class="text-gold font-display text-lg mb-2">Vòng 3</div>
+                            <h4 class="font-serif font-semibold text-crimson mb-2">Phân định</h4>
+                            <p class="text-sm">Tìm ra sự đồng thuận về hướng đi. Không bỏ phiếu, mà tìm "tiếng nói
+                                chung".</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="thuc-hanh">
+                    <h2 class="font-display text-2xl text-crimson mt-12 mb-6 flex items-center gap-3">
+                        <span
+                            class="bg-gold text-white w-10 h-10 rounded-full flex items-center justify-center text-lg">4.4</span>
+                        Thực Hành Cụ Thể: Bước Đầu Tiên
+                    </h2>
+
+                    <div class="space-y-4 mb-8">
+                        <div class="bg-white p-5 rounded-xl shadow-lg flex gap-4">
+                            <span class="text-2xl">🙏</span>
+                            <div>
+                                <h4 class="font-serif font-semibold text-crimson mb-1">Cầu nguyện cho kẻ thù</h4>
+                                <p class="text-sm text-charcoal/70">Mỗi ngày, dành một phút cầu nguyện cho người mà ta
+                                    đang có xung đột hoặc định kiến.</p>
+                            </div>
+                        </div>
+                        <div class="bg-white p-5 rounded-xl shadow-lg flex gap-4">
+                            <span class="text-2xl">☕</span>
+                            <div>
+                                <h4 class="font-serif font-semibold text-gold mb-1">Một buổi cà phê với người khác
+                                </h4>
+                                <p class="text-sm text-charcoal/70">Mỗi tháng, chủ động gặp gỡ một người thuộc tôn giáo,
+                                    quan điểm, hay hoàn cảnh khác biệt.</p>
+                            </div>
+                        </div>
+                        <div class="bg-white p-5 rounded-xl shadow-lg flex gap-4">
+                            <span class="text-2xl">📚</span>
+                            <div>
+                                <h4 class="font-serif font-semibold text-crimson mb-1">Đọc từ nguồn đa dạng</h4>
+                                <p class="text-sm text-charcoal/70">Chủ động tìm đọc quan điểm từ các nguồn khác quan
+                                    điểm của mình, để hiểu "bên kia" nghĩ gì.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Section 4.5: Giáo Hội Hành Động -->
+                <section id="hanh-dong">
+                    <h2 class="font-display text-2xl text-crimson mt-12 mb-6 flex items-center gap-3">
+                        <span
+                            class="bg-crimson text-white w-10 h-10 rounded-full flex items-center justify-center text-lg">4.5</span>
+                        Giáo Hội Hành Động: Số Liệu Về Yêu Thương Cụ Thể
+                    </h2>
+
+                    <p class="leading-relaxed mb-6">
+                        Giáo hội Công giáo không chỉ rao giảng tình yêu, mà còn <strong>thể hiện tình yêu qua hành động
+                            có hệ thống</strong> trên quy mô toàn cầu. Các số liệu từ Vatican cho thấy mạng lưới bác ái
+                        khổng lồ của Giáo hội:
+                    </p>
+
+                    <!-- Vatican Statistics -->
+                    <div class="grid md:grid-cols-2 gap-4 my-8">
+                        <div class="bg-gradient-to-br from-crimson/5 to-gold/5 p-5 rounded-xl border border-gold/20">
+                            <div class="text-3xl font-bold text-crimson mb-2">5,377</div>
+                            <p class="text-sm text-charcoal/80"><strong>Bệnh viện</strong> do Giáo hội Công giáo vận
+                                hành trên toàn cầu (Fides, 2023)</p>
+                        </div>
+                        <div class="bg-gradient-to-br from-crimson/5 to-gold/5 p-5 rounded-xl border border-gold/20">
+                            <div class="text-3xl font-bold text-crimson mb-2">13,895</div>
+                            <p class="text-sm text-charcoal/80"><strong>Phòng khám miễn phí</strong> phục vụ người nghèo
+                                và vùng xa</p>
+                        </div>
+                        <div class="bg-gradient-to-br from-crimson/5 to-gold/5 p-5 rounded-xl border border-gold/20">
+                            <div class="text-3xl font-bold text-crimson mb-2">62.1 triệu</div>
+                            <p class="text-sm text-charcoal/80"><strong>Học sinh</strong> trong các trường Công giáo từ
+                                mẫu giáo đến đại học</p>
+                        </div>
+                        <div class="bg-gradient-to-br from-crimson/5 to-gold/5 p-5 rounded-xl border border-gold/20">
+                            <div class="text-3xl font-bold text-crimson mb-2">15,566</div>
+                            <p class="text-sm text-charcoal/80"><strong>Nhà cho người cao tuổi</strong> và người bệnh
+                                mãn tính được chăm sóc</p>
+                        </div>
+                    </div>
+
+                    <h3 class="font-serif text-lg font-semibold text-charcoal mt-8 mb-4">Tình nguyện: Đức tin sinh hoa
+                        trái</h3>
+
+                    <p class="leading-relaxed mb-6">
+                        Nghiên cứu từ Úc (Productivity Commission) cho thấy <strong>người có tôn giáo có khả năng tình
+                            nguyện cao hơn 74%</strong> so với người chưa từng có tôn giáo. Đáng chú ý, những người
+                        <em>hoán cải</em> (tức đón nhận đức tin khi đã trưởng thành) có tỷ lệ tình nguyện <strong>cao
+                            hơn 122%</strong>, đóng góp ước tính 439 triệu giờ hàng năm cho xã hội Úc trị giá từ 9-20
+                        tỷ AUD.
+                    </p>
+
+                    <div class="bg-gradient-to-br from-crimson/5 to-gold/5 p-6 rounded-xl border border-gold/20">
+                        <h4 class="font-serif font-semibold text-crimson mb-3">Hệ quả mục vụ</h4>
+                        <p class="leading-relaxed">
+                            Các số liệu này minh chứng rằng <strong>đức tin đích thực sinh hoa trái trong hành
+                                động</strong>. Văn hóa gặp gỡ của Đức Phanxicô không phải là lý thuyết trừu tượng, mà
+                            đã và đang được hiện thực hóa qua mạng lưới bác ái toàn cầu. Người Kitô hữu được mời gọi
+                            không chỉ tin mà còn làm biến tình yêu thành hành động cụ thể mỗi ngày, từ những việc
+                            nhỏ nhất đến những dự án lớn nhất.
+                        </p>
+                    </div>
+                </section>
+
+                <!-- APA References -->
+                <section id="tham-khao" class="apa-references">
+                    <h3>📚 Tài Liệu Tham Khảo</h3>
+                    <div class="apa-reference-item">
+                        Francis. (2020). <em>Fratelli Tutti: On fraternity and social friendship</em>. Vatican Press.
+                    </div>
+                    <div class="apa-reference-item">
+                        Francis. (2015). <em>Laudato Si': On care for our common home</em>. Vatican Press.
+                    </div>
+                    <div class="apa-reference-item">
+                        Francis. (2013). <em>Evangelii Gaudium: On the proclamation of the Gospel in today's world</em>.
+                        Vatican Press.
+                    </div>
+                    <div class="apa-reference-item">
+                        General Secretariat of the Synod. (2023). <em>Enlarge the space of your tent: Working document
+                            for the continental stage</em>. Vatican Press.
+                    </div>
+                    <div class="apa-reference-item">
+                        Kasper, W. (2015). <em>Pope Francis' revolution of tenderness and love</em>. New York: Paulist
+                        Press.
+                    </div>
+                    <div class="apa-reference-item">
+                        National Institutes of Health. (2023). Prosocial behavior and psychological well-being: A
+                        cross-sectional study. <em>NIH Research Database</em>.
+                    </div>
+                    <div class="apa-reference-item">
+                        Agenzia Fides. (2023). <em>Church Statistics 2023</em>. Vatican: Congregation for the
+                        Evangelization of Peoples.
+                    </div>
+                    <div class="apa-reference-item">
+                        Australian Productivity Commission. (2023). Religious engagement and volunteering rates in
+                        Australia.
+                    </div>
+                    <div class="apa-reference-item">
+                        Psychology Today. (2024). The neuroscience of helping: How altruism benefits the brain.
+                    </div>
+                </section>
+
+                <!-- Navigation -->
+                <div class="flex justify-between items-center mt-12 pt-8 border-t border-gold/20">
+                    <a href="loai-tru.html"
+                        class="flex items-center gap-2 text-charcoal/70 hover:text-crimson transition"><span>←</span>
+                        Phần III: Loại Trừ</a>
+                    <a href="ket-luan.html"
+                        class="flex items-center gap-2 bg-crimson text-white px-5 py-2 rounded-lg hover:bg-crimson/90 transition">Kết
+                        Luận <span>→</span></a>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-charcoal text-white py-12 mt-12">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <p class="font-serif text-lg md:text-xl italic text-white/90 leading-relaxed">
+                "Không có người ngoài cuộc trong Vương quốc của Thiên Chúa, chỉ có những người anh em mà chúng ta chưa
+                kịp nhận ra."
+            </p>
+            <div class="mt-8 pt-6 border-t border-white/10 text-sm text-white/60">
+                © 2026 | Đức Tin và Người Ngoài Cuộc
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

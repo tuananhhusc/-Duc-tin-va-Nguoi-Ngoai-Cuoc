@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đức Tin và Người Ngoài Cuộc | Sống Tin Mừng giữa những khác biệt và định kiến </title>
+    <meta name="description"
+        content="Báo cáo nghiên cứu chuyên sâu về đức tin và người ngoài cuộc - Hiện thực hóa Tin Mừng giữa những khác biệt và định kiến">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Noto+Serif:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600&family=Cinzel:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        parchment: '#F9F7F2',
+                        crimson: '#781D1D',
+                        gold: '#C5A059',
+                        charcoal: '#333333',
+                        cream: '#FAF8F3'
+                    },
+                    fontFamily: {
+                        'serif': ['Noto Serif', 'serif'],
+                        'display': ['Cinzel', 'serif'],
+                        'heading': ['Playfair Display', 'serif'],
+                        'sans': ['Be Vietnam Pro', 'Inter', 'sans-serif'],
+                        'vietnamese': ['Be Vietnam Pro', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="font-sans text-charcoal">
+    <!-- Navigation Bar -->
+    <nav id="navbar" class="navbar fixed top-0 left-0 right-0 z-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex items-center justify-between h-16">
+                <!-- Logo -->
+                <a href="index.html" class="flex items-center gap-2">
+                    <span class="text-gold text-2xl">✝</span>
+                    <span class="font-heading text-crimson font-bold hidden sm:inline">Đức Tin & Người Ngoài Cuộc</span>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center gap-6">
+                    <a href="dan-nhap.html" class="nav-link text-sm font-medium">Dẫn Nhập</a>
+                    <a href="kinh-thanh.html" class="nav-link text-sm font-medium">Kinh Thánh</a>
+                    <a href="viet-nam.html" class="nav-link text-sm font-medium">Việt Nam</a>
+                    <a href="loai-tru.html" class="nav-link text-sm font-medium">Loại Trừ</a>
+                    <a href="gap-go.html" class="nav-link text-sm font-medium">Gặp Gỡ</a>
+                    <a href="ket-luan.html" class="nav-link text-sm font-medium">Kết Luận</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobileMenuToggle" class="md:hidden p-2 text-crimson">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobileMenuOverlay" class="mobile-menu-overlay"></div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="mobile-menu p-6">
+        <div class="flex items-center justify-between mb-8">
+            <div class="flex items-center gap-2">
+                <span class="text-gold text-xl">✝</span>
+                <span class="font-heading text-crimson font-bold text-lg">Đức Tin & Người Ngoài Cuộc</span>
+            </div>
+            <button id="mobileMenuClose" class="p-2 text-charcoal hover:text-crimson">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                </svg>
+            </button>
+        </div>
+        <nav class="space-y-4">
+            <a href="dan-nhap.html" class="block py-2 text-charcoal hover:text-crimson font-medium">Dẫn Nhập</a>
+            <a href="kinh-thanh.html" class="block py-2 text-charcoal hover:text-crimson font-medium">Kinh Thánh</a>
+            <a href="viet-nam.html" class="block py-2 text-charcoal hover:text-crimson font-medium">Việt Nam</a>
+            <a href="loai-tru.html" class="block py-2 text-charcoal hover:text-crimson font-medium">Loại Trừ</a>
+            <a href="gap-go.html" class="block py-2 text-charcoal hover:text-crimson font-medium">Gặp Gỡ</a>
+            <a href="ket-luan.html" class="block py-2 text-charcoal hover:text-crimson font-medium">Kết Luận</a>
+        </nav>
+    </div>
+
+    <!-- Hero Section -->
+    <header class="min-h-screen flex items-center justify-center relative overflow-hidden pt-16">
+        <div class="absolute inset-0 opacity-5">
+            <div class="absolute top-20 left-10 text-9xl cross-ornament">✝</div>
+            <div class="absolute bottom-10 right-10 text-9xl cross-ornament">✝</div>
+            <div class="absolute top-1/2 left-1/4 text-6xl cross-ornament">☦</div>
+            <div class="absolute top-1/3 right-1/4 text-6xl cross-ornament">🕊️</div>
+        </div>
+        <div class="text-center px-6 max-w-4xl mx-auto relative z-10">
+            <!-- Decorative Cross -->
+            <div class="text-gold text-5xl mb-6 animate-pulse">✝</div>
+
+            <!-- Main Title -->
+            <h1 class="font-heading text-4xl sm:text-5xl md:text-6xl lg:text-7xl text-crimson mb-4 leading-tight drop-shadow-sm"
+                style="font-family: 'Playfair Display', serif;">
+                Đức Tin và Người Ngoài Cuộc
+            </h1>
+
+            <!-- Decorative Divider -->
+            <div class="flex items-center justify-center gap-4 mb-6">
+                <div class="w-16 h-px bg-gradient-to-r from-transparent to-gold"></div>
+                <span class="text-gold text-xl">❖</span>
+                <div class="w-16 h-px bg-gradient-to-l from-transparent to-gold"></div>
+            </div>
+
+            <!-- Subtitle -->
+            <p
+                class="font-serif text-lg sm:text-xl md:text-2xl text-charcoal/85 italic mb-8 max-w-3xl mx-auto leading-relaxed">
+                Hiện Thực Hóa Tin Mừng Giữa Những Khác Biệt và Định Kiến
+            </p>
+
+            <!-- Description Box -->
+            <div
+                class="bg-white/60 backdrop-blur-sm border border-gold/30 rounded-xl px-6 py-5 max-w-2xl mx-auto mb-10 shadow-lg">
+                <p class="text-charcoal/80 leading-relaxed text-base md:text-lg">
+                    Khám phá hành trình đức tin trong thế giới đa dạng nơi mỗi người, dù khác biệt, đều được mời gọi
+                    trở thành anh chị em của nhau.
+                </p>
+            </div>
+            <a href="dan-nhap.html"
+                class="inline-flex items-center gap-2 bg-crimson text-white px-6 py-3 rounded-lg hover:bg-crimson/90 transition font-medium">
+                Bắt đầu đọc <span>→</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- Footer -->
+    <footer class="bg-charcoal text-white py-12">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <p class="font-serif text-lg md:text-xl italic text-white/90 leading-relaxed">
+                "Không có người ngoài cuộc trong Vương quốc của Thiên Chúa, chỉ có những người anh em mà chúng ta chưa
+                kịp nhận ra."
+            </p>
+            <div class="mt-8 pt-6 border-t border-white/10 text-sm text-white/60">
+                © 2026 | Đức tin và Người ngoài cuộc: Sống Tin Mừng giữa những khác biệt và định kiến
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

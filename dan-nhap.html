@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dẫn Nhập | Đức Tin và Người Ngoài Cuộc</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Noto+Serif:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600&family=Cinzel:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { parchment: '#F9F7F2', crimson: '#781D1D', gold: '#C5A059', charcoal: '#333333', cream: '#FAF8F3' },
+                    fontFamily: { 'serif': ['Noto Serif', 'serif'], 'display': ['Cinzel', 'serif'], 'heading': ['Playfair Display', 'serif'], 'sans': ['Be Vietnam Pro', 'Inter', 'sans-serif'], 'vietnamese': ['Be Vietnam Pro', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="font-sans text-charcoal">
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar fixed top-0 left-0 right-0 z-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex items-center justify-between h-16">
+                <a href="index.html" class="flex items-center gap-2">
+                    <span class="text-gold text-2xl">✝</span>
+                    <span class="font-heading text-crimson font-bold hidden sm:inline">Đức Tin & Người Ngoài
+                        Cuộc</span>
+                </a>
+                <div class="hidden md:flex items-center gap-6">
+                    <a href="dan-nhap.html" class="nav-link active text-sm font-medium">Dẫn Nhập</a>
+                    <a href="kinh-thanh.html" class="nav-link text-sm font-medium">Kinh Thánh</a>
+                    <a href="viet-nam.html" class="nav-link text-sm font-medium">Việt Nam</a>
+                    <a href="loai-tru.html" class="nav-link text-sm font-medium">Loại Trừ</a>
+                    <a href="gap-go.html" class="nav-link text-sm font-medium">Gặp Gỡ</a>
+                    <a href="ket-luan.html" class="nav-link text-sm font-medium">Kết Luận</a>
+                </div>
+                <button id="mobileMenuToggle" class="md:hidden p-2 text-crimson">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenuOverlay" class="mobile-menu-overlay"></div>
+    <div id="mobileMenu" class="mobile-menu p-6">
+        <div class="flex items-center justify-between mb-8">
+            <div class="flex items-center gap-2">
+                <span class="text-gold text-xl">✝</span>
+                <span class="font-heading text-crimson font-bold text-lg">Đức Tin & Người Ngoài Cuộc</span>
+            </div>
+            <button id="mobileMenuClose" class="p-2 text-charcoal hover:text-crimson">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                </svg>
+            </button>
+        </div>
+        <nav class="space-y-4">
+            <nav class="space-y-4">
+                <a href="dan-nhap.html" class="block py-2 text-crimson font-medium">Dẫn Nhập</a>
+                <a href="kinh-thanh.html" class="block py-2 text-charcoal hover:text-crimson font-medium">Kinh Thánh</a>
+                <a href="viet-nam.html" class="block py-2 text-charcoal hover:text-crimson font-medium">Việt Nam</a>
+                <a href="loai-tru.html" class="block py-2 text-charcoal hover:text-crimson font-medium">Loại Trừ</a>
+                <a href="gap-go.html" class="block py-2 text-charcoal hover:text-crimson font-medium">Gặp Gỡ</a>
+                <a href="ket-luan.html" class="block py-2 text-charcoal hover:text-crimson font-medium">Kết Luận</a>
+            </nav>
+    </div>
+
+    <!-- Page Header -->
+    <header class="pt-24 pb-12 px-6 bg-gradient-to-b from-cream to-parchment">
+        <div class="max-w-4xl mx-auto text-center">
+            <h1 class="font-heading text-4xl md:text-5xl text-crimson mb-4"
+                style="font-family: 'Playfair Display', serif;">Dẫn Nhập</h1>
+            <p class="text-charcoal/70 font-serif italic">Biện chứng pháp của Sự Loại Trừ và Lời Mời Gọi Hiệp Thông</p>
+        </div>
+    </header>
+
+    <!-- Content with Sidebar -->
+    <main class="px-6 py-12">
+        <div class="content-with-sidebar">
+            <!-- Sidebar TOC -->
+            <aside class="hidden lg:block">
+                <nav class="content-sidebar-toc bg-white/50 rounded-xl p-4">
+                    <h4 class="font-display text-sm text-crimson mb-4 uppercase tracking-wide">Nội Dung</h4>
+                    <a href="#boi-canh" class="active">Bối cảnh nghiên cứu</a>
+                    <a href="#muc-dich">Mục đích nghiên cứu</a>
+                    <a href="#van-kien">Nền tảng văn kiện</a>
+                    <a href="#cau-truc">Cấu trúc nghiên cứu</a>
+                    <a href="#tham-khao">Tài liệu tham khảo</a>
+                </nav>
+            </aside>
+
+            <!-- Main Content -->
+            <article class="prose-academic max-w-none">
+                <section id="boi-canh">
+                    <p class="drop-cap leading-relaxed mb-6 text-lg">
+                        Trong bối cảnh hậu hiện đại và toàn cầu hóa, khái niệm <strong>"Người ngoài cuộc"</strong> (The
+                        Outsider) đã trở thành một phạm trù trung tâm không chỉ trong xã hội học mà còn trong thần học
+                        hệ thống và thần học mục vụ. Sự phân mảnh của xã hội đương đại, bị xâu xé bởi các lằn ranh sắc
+                        tộc, tôn giáo, chính trị và kinh tế, đã đặt cộng đoàn Kitô hữu trước một thách đố hiện sinh.
+                    </p>
+
+                    <div class="blockquote-scripture my-8 p-6 pl-8 rounded-r-lg italic font-serif text-xl">
+                        "Làm thế nào để sống căn tính Tin Mừng vốn dĩ mang bản chất hiệp thông (communio) trong một
+                        thế giới được vận hành bởi các cơ chế của sự loại trừ và định kiến?"
+                    </div>
+
+                    <p class="leading-relaxed mb-6">
+                        Theo nghiên cứu của Pew Research Center (2023), khoảng 84% dân số thế giới tự nhận mình thuộc về
+                        một tôn giáo nào đó, trong khi sự đa dạng tôn giáo ngày càng gia tăng tại hầu hết các quốc gia.
+                        Điều này đặt ra câu hỏi cấp bách về cách thức các cộng đoàn đức tin có thể sống chung trong hòa
+                        bình và tôn trọng lẫn nhau.
+                    </p>
+                </section>
+
+                <section id="muc-dich">
+                    <h2 class="font-display text-2xl text-crimson mt-12 mb-6">Mục Đích Nghiên Cứu</h2>
+                    <p class="leading-relaxed mb-6">
+                        Báo cáo này nhằm mục đích giải mã mối tương quan biện chứng giữa đức tin Kitô giáo và thực tại
+                        của sự khác biệt. Không dừng lại ở việc liệt kê các hiện tượng, nghiên cứu này sẽ đi sâu vào:
+                    </p>
+
+                    <div class="grid md:grid-cols-2 gap-4 mb-8">
+                        <div class="bg-white p-5 rounded-xl shadow-lg border-l-4 border-crimson">
+                            <h3 class="font-serif font-semibold text-crimson mb-2">Cấu trúc bản thể của định kiến</h3>
+                            <p class="text-sm text-charcoal/70">Phân tích sâu về nguồn gốc tâm lý học xã hội và cơ chế
+                                của định kiến trong xã hội đương đại.</p>
+                        </div>
+                        <div class="bg-white p-5 rounded-xl shadow-lg border-l-4 border-gold">
+                            <h3 class="font-serif font-semibold text-crimson mb-2">Thần học về hình ảnh người lạ</h3>
+                            <p class="text-sm text-charcoal/70">Quan điểm Kinh Thánh và Giáo hội về người xa lạ, dựa
+                                trên truyền thống từ Abraham đến Fratelli Tutti.</p>
+                        </div>
+                        <div class="bg-white p-5 rounded-xl shadow-lg border-l-4 border-gold">
+                            <h3 class="font-serif font-semibold text-crimson mb-2">Bối cảnh tôn giáo Việt Nam</h3>
+                            <p class="text-sm text-charcoal/70">Khảo sát thực địa môi trường đa tôn giáo với 27% dân số
+                                theo tôn giáo chính thức (GCRA, 2023).</p>
+                        </div>
+                        <div class="bg-white p-5 rounded-xl shadow-lg border-l-4 border-crimson">
+                            <h3 class="font-serif font-semibold text-crimson mb-2">Linh đạo của sự Gặp gỡ</h3>
+                            <p class="text-sm text-charcoal/70">Phương pháp luận mục vụ dựa trên Văn hóa gặp gỡ của
+                                Đức Giáo Hoàng Phanxicô.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="van-kien">
+                    <h2 class="font-display text-2xl text-crimson mt-12 mb-6">Nền Tảng Văn Kiện</h2>
+                    <p class="leading-relaxed mb-6">
+                        Nghiên cứu này dựa trên nền tảng các văn kiện Huấn quyền gần đây, đặc biệt là các thông điệp của
+                        Đức Giáo Hoàng Phanxicô về tình huynh đệ và chăm sóc ngôi nhà chung:
+                    </p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-start gap-3">
+                            <span class="text-gold mt-1">✝</span>
+                            <span><strong>Fratelli Tutti</strong> (2020) – Thông điệp về tình huynh đệ và tình bạn xã
+                                hội, kêu gọi xây dựng một thế giới không có "người ngoài cuộc".</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-gold mt-1">✝</span>
+                            <span><strong>Laudato Si'</strong> (2015) – Thông điệp về việc chăm sóc ngôi nhà chung, mở
+                                rộng khái niệm anh em đến toàn thể thụ tạo.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-gold mt-1">✝</span>
+                            <span><strong>Thư chung HĐGMVN 2025</strong> – Sứ mạng loan báo Tin Mừng trong bối cảnh đa
+                                văn hóa và đa tôn giáo Việt Nam.</span>
+                        </li>
+                    </ul>
+                </section>
+
+                <section id="cau-truc">
+                    <h2 class="font-display text-2xl text-crimson mt-12 mb-6">Cấu Trúc Nghiên Cứu</h2>
+                    <p class="leading-relaxed mb-6">
+                        Nghiên cứu được cấu trúc thành năm phần chính, đi từ nền tảng Kinh Thánh, qua phân tích xã hội
+                        học tôn giáo, đến các ứng dụng mục vụ cụ thể:
+                    </p>
+
+                    <div class="bg-cream rounded-xl p-6 mb-8">
+                        <div class="space-y-4">
+                            <a href="kinh-thanh.html"
+                                class="flex items-center gap-4 p-3 bg-white rounded-lg hover:shadow-md transition">
+                                <span
+                                    class="bg-crimson text-white w-8 h-8 rounded-full flex items-center justify-center font-display font-bold">I</span>
+                                <span class="font-medium">Nền tảng Kinh Thánh và Thần học về sự khác biệt</span>
+                            </a>
+                            <a href="viet-nam.html"
+                                class="flex items-center gap-4 p-3 bg-white rounded-lg hover:shadow-md transition">
+                                <span
+                                    class="bg-gold text-white w-8 h-8 rounded-full flex items-center justify-center font-display font-bold">II</span>
+                                <span class="font-medium">Bối cảnh Việt Nam – Sống đạo trong môi trường đa tôn
+                                    giáo</span>
+                            </a>
+                            <a href="loai-tru.html"
+                                class="flex items-center gap-4 p-3 bg-white rounded-lg hover:shadow-md transition">
+                                <span
+                                    class="bg-crimson text-white w-8 h-8 rounded-full flex items-center justify-center font-display font-bold">III</span>
+                                <span class="font-medium">Giải phẫu các hình thức "Người ngoài cuộc" và sự loại
+                                    trừ</span>
+                            </a>
+                            <a href="gap-go.html"
+                                class="flex items-center gap-4 p-3 bg-white rounded-lg hover:shadow-md transition">
+                                <span
+                                    class="bg-gold text-white w-8 h-8 rounded-full flex items-center justify-center font-display font-bold">IV</span>
+                                <span class="font-medium">Hướng tới một linh đạo của sự Gặp gỡ và Hòa giải</span>
+                            </a>
+                            <a href="ket-luan.html"
+                                class="flex items-center gap-4 p-3 bg-white rounded-lg hover:shadow-md transition">
+                                <span
+                                    class="bg-crimson text-white w-8 h-8 rounded-full flex items-center justify-center font-display font-bold">V</span>
+                                <span class="font-medium">Kết luận và Kiến nghị</span>
+                            </a>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- APA References -->
+                <section id="tham-khao" class="apa-references">
+                    <h3>📚 Tài Liệu Tham Khảo</h3>
+                    <div class="apa-reference-item">
+                        Francis. (2020). <em>Fratelli Tutti: On fraternity and social friendship</em>. Vatican Press.
+                    </div>
+                    <div class="apa-reference-item">
+                        Francis. (2015). <em>Laudato Si': On care for our common home</em>. Vatican Press.
+                    </div>
+                    <div class="apa-reference-item">
+                        Government Committee for Religious Affairs [GCRA]. (2023). <em>White Book on Religion in
+                            Vietnam</em>. Hanoi: GCRA.
+                    </div>
+                    <div class="apa-reference-item">
+                        Hội đồng Giám mục Việt Nam [HĐGMVN]. (2025). <em>Thư chung năm 2025: Sứ mạng loan báo Tin
+                            Mừng</em>. Hà Nội: HĐGMVN.
+                    </div>
+                    <div class="apa-reference-item">
+                        Pew Research Center. (2023). <em>The global religious landscape</em>. Washington, DC: Pew
+                        Research Center.
+                    </div>
+                </section>
+
+                <!-- Navigation -->
+                <div class="flex justify-between items-center mt-12 pt-8 border-t border-gold/20">
+                    <a href="index.html" class="flex items-center gap-2 text-charcoal/70 hover:text-crimson transition">
+                        <span>←</span> Trang chủ
+                    </a>
+                    <a href="kinh-thanh.html"
+                        class="flex items-center gap-2 bg-crimson text-white px-5 py-2 rounded-lg hover:bg-crimson/90 transition">
+                        Phần I: Kinh Thánh <span>→</span>
+                    </a>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-charcoal text-white py-12 mt-12">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <p class="font-serif text-lg md:text-xl italic text-white/90 leading-relaxed">
+                "Không có người ngoài cuộc trong Vương quốc của Thiên Chúa, chỉ có những người anh em mà chúng ta chưa
+                kịp nhận ra."
+            </p>
+            <div class="mt-8 pt-6 border-t border-white/10 text-sm text-white/60">
+                © 2026 | Đức Tin và Người Ngoài Cuộc
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

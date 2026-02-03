@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phần II: Bối Cảnh Việt Nam | Đức Tin và Người Ngoài Cuộc</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Noto+Serif:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600&family=Cinzel:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        tailwind.config = {
+            theme: { extend: { colors: { parchment: '#F9F7F2', crimson: '#781D1D', gold: '#C5A059', charcoal: '#333333', cream: '#FAF8F3' }, fontFamily: { 'serif': ['Noto Serif', 'serif'], 'display': ['Cinzel', 'serif'], 'heading': ['Playfair Display', 'serif'], 'sans': ['Be Vietnam Pro', 'Inter', 'sans-serif'], 'vietnamese': ['Be Vietnam Pro', 'sans-serif'] } } }
+        }
+    </script>
+</head>
+
+<body class="font-sans text-charcoal">
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar fixed top-0 left-0 right-0 z-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex items-center justify-between h-16">
+                <a href="index.html" class="flex items-center gap-2"><span class="text-gold text-2xl">✝</span><span
+                        class="font-heading text-crimson font-bold hidden sm:inline">Đức Tin & Người Ngoài
+                        Cuộc</span></a>
+                <div class="hidden md:flex items-center gap-6">
+                    <a href="dan-nhap.html" class="nav-link text-sm font-medium">Dẫn Nhập</a>
+                    <a href="kinh-thanh.html" class="nav-link text-sm font-medium">Kinh Thánh</a>
+                    <a href="viet-nam.html" class="nav-link active text-sm font-medium">Việt Nam</a>
+                    <a href="loai-tru.html" class="nav-link text-sm font-medium">Loại Trừ</a>
+                    <a href="gap-go.html" class="nav-link text-sm font-medium">Gặp Gỡ</a>
+                    <a href="ket-luan.html" class="nav-link text-sm font-medium">Kết Luận</a>
+                </div>
+                <button id="mobileMenuToggle" class="md:hidden p-2 text-crimson"><svg class="w-6 h-6" fill="none"
+                        stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16M4 18h16" />
+                    </svg></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenuOverlay" class="mobile-menu-overlay"></div>
+    <div id="mobileMenu" class="mobile-menu p-6">
+        <div class="flex items-center justify-between mb-8">
+            <div class="flex items-center gap-2">
+                <span class="text-gold text-xl">✝</span>
+                <span class="font-heading text-crimson font-bold text-lg">Đức Tin & Người Ngoài Cuộc</span>
+            </div>
+            <button id="mobileMenuClose" class="p-2 text-charcoal hover:text-crimson">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                </svg>
+            </button>
+        </div>
+        <nav class="space-y-4">
+            <a href="dan-nhap.html" class="block py-2 text-charcoal hover:text-crimson font-medium">Dẫn Nhập</a>
+            <a href="kinh-thanh.html" class="block py-2 text-charcoal hover:text-crimson font-medium">Kinh Thánh</a>
+            <a href="viet-nam.html" class="block py-2 text-crimson font-medium">Việt Nam</a>
+            <a href="loai-tru.html" class="block py-2 text-charcoal hover:text-crimson font-medium">Loại Trừ</a>
+            <a href="gap-go.html" class="block py-2 text-charcoal hover:text-crimson font-medium">Gặp Gỡ</a>
+            <a href="ket-luan.html" class="block py-2 text-charcoal hover:text-crimson font-medium">Kết Luận</a>
+        </nav>
+    </div>
+
+    <!-- Page Header -->
+    <header class="pt-24 pb-12 px-6 bg-gradient-to-b from-cream to-parchment">
+        <div class="max-w-4xl mx-auto text-center">
+
+            <h1 class="font-heading text-4xl md:text-5xl text-crimson mb-4"
+                style="font-family: 'Playfair Display', serif;">Bối Cảnh Việt Nam</h1>
+            <p class="text-charcoal/70 font-serif italic">Sống Đạo Trong Môi Trường Đa Tôn Giáo và Đa Văn Hóa</p>
+        </div>
+    </header>
+
+    <!-- Content with Sidebar -->
+    <main class="px-6 py-12">
+        <div class="content-with-sidebar">
+            <!-- Sidebar TOC -->
+            <aside class="hidden lg:block">
+                <nav class="content-sidebar-toc bg-white/50 rounded-xl p-4">
+                    <h4 class="font-display text-sm text-crimson mb-4 uppercase tracking-wide">Nội Dung</h4>
+                    <a href="#thong-ke" class="active">Thống kê tôn giáo</a>
+                    <a href="#doi-thoai">2.1 Đối thoại liên tôn</a>
+                    <a href="#su-mang">2.2 Sứ mạng 2025</a>
+                    <a href="#di-dan">2.3 Di dân</a>
+                    <a href="#giao-hoi-hanh-dong">2.4 Giáo hội hành động</a>
+                    <a href="#tham-khao">Tài liệu tham khảo</a>
+                </nav>
+            </aside>
+
+            <!-- Main Content -->
+            <article class="prose-academic max-w-none">
+                <p class="drop-cap leading-relaxed mb-6 text-lg">
+                    Việt Nam, với đặc thù là một quốc gia đa tín ngưỡng, nơi Phật giáo, Công giáo, Tin Lành, Cao Đài,
+                    Hòa Hảo và Tín ngưỡng thờ cúng tổ tiên cùng chung sống đan xen, là một "phòng thí nghiệm" sống động
+                    cho thần học về sự gặp gỡ.
+                </p>
+
+                <!-- Statistics Section -->
+                <section id="thong-ke" class="mb-12">
+                    <h2 class="font-display text-2xl text-crimson mb-6">Thống Kê Tôn Giáo Việt Nam (2023)</h2>
+
+                    <!-- Stats Grid -->
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
+                        <div class="stat-box">
+                            <div class="stat-value">104.8</div>
+                            <div class="stat-label">Triệu dân</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-value">27%</div>
+                            <div class="stat-label">Theo tôn giáo</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-value">6.6%</div>
+                            <div class="stat-label">Công giáo</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-value">13.3%</div>
+                            <div class="stat-label">Phật giáo</div>
+                        </div>
+                    </div>
+
+                    <!-- Chart -->
+                    <div class="bg-white rounded-xl p-6 shadow-lg mb-8">
+                        <h3 class="font-serif text-lg text-crimson mb-4 text-center">Phân Bố Tôn Giáo Tại Việt Nam</h3>
+                        <div class="max-w-sm mx-auto"><canvas id="religionChart"></canvas></div>
+                        <p class="text-xs text-charcoal/60 mt-4 text-center">Nguồn: GCRA White Book on Religion, 2023
+                        </p>
+                    </div>
+
+                    <!-- Data Table -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden mb-8">
+                        <div class="bg-crimson text-white px-6 py-4">
+                            <h4 class="font-serif text-lg">Bảng 2.1: Số Liệu Tôn Giáo Chi Tiết</h4>
+                        </div>
+                        <div class="overflow-x-auto">
+                            <table class="w-full text-sm">
+                                <thead class="bg-gold/20">
+                                    <tr>
+                                        <th class="text-left p-4 font-serif">Tôn Giáo</th>
+                                        <th class="text-right p-4 font-serif">Số Tín Đồ</th>
+                                        <th class="text-right p-4 font-serif">Tỷ Lệ</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr class="border-b border-gold/10">
+                                        <td class="p-4">Phật giáo</td>
+                                        <td class="p-4 text-right">~14 triệu</td>
+                                        <td class="p-4 text-right font-semibold">13.3%</td>
+                                    </tr>
+                                    <tr class="border-b border-gold/10 bg-cream/50">
+                                        <td class="p-4">Công giáo</td>
+                                        <td class="p-4 text-right">~7 triệu</td>
+                                        <td class="p-4 text-right font-semibold">6.6%</td>
+                                    </tr>
+                                    <tr class="border-b border-gold/10">
+                                        <td class="p-4">Cao Đài</td>
+                                        <td class="p-4 text-right">~1.1 triệu</td>
+                                        <td class="p-4 text-right">1.1%</td>
+                                    </tr>
+                                    <tr class="border-b border-gold/10 bg-cream/50">
+                                        <td class="p-4">Tin Lành</td>
+                                        <td class="p-4 text-right">~1 triệu</td>
+                                        <td class="p-4 text-right">1.0%</td>
+                                    </tr>
+                                    <tr class="border-b border-gold/10">
+                                        <td class="p-4">Hòa Hảo</td>
+                                        <td class="p-4 text-right">~1.5 triệu</td>
+                                        <td class="p-4 text-right">1.4%</td>
+                                    </tr>
+                                    <tr class="bg-cream/50">
+                                        <td class="p-4 font-semibold">Tổng theo tôn giáo</td>
+                                        <td class="p-4 text-right font-semibold">~26.5 triệu</td>
+                                        <td class="p-4 text-right font-semibold text-crimson">27%</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="doi-thoai">
+                    <h2 class="font-display text-2xl text-crimson mt-12 mb-6 flex items-center gap-3">
+                        <span
+                            class="bg-crimson text-white w-10 h-10 rounded-full flex items-center justify-center text-lg">2.1</span>
+                        Đối Thoại Liên Tôn: Từ Lý Thuyết Đến Thực Hành
+                    </h2>
+
+                    <p class="leading-relaxed mb-6">
+                        Giáo hội Công giáo Việt Nam đã nỗ lực chuyển dịch từ thái độ phòng vệ sang thái độ đối thoại
+                        tích cực, dựa trên tinh thần của Công đồng Vatican II và văn kiện <em>Nostra Aetate</em> (1965).
+                        Theo số liệu của HĐGMVN, hiện có hơn 3,000 cơ sở bác ái xã hội do Giáo hội điều hành phục vụ mọi
+                        người không phân biệt tôn giáo.
+                    </p>
+
+                    <div class="grid md:grid-cols-2 gap-6 mb-8">
+                        <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-crimson">
+                            <h4 class="font-serif font-semibold text-crimson mb-2">Đối thoại của cuộc sống</h4>
+                            <p class="text-sm">Sống cùng khu xóm, chia sẻ vui buồn, tương trợ nhau trong đời sống thường
+                                nhật — biến đức tin thành chứng tá sống động.</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-gold">
+                            <h4 class="font-serif font-semibold text-gold mb-2">Đối thoại của hành động</h4>
+                            <p class="text-sm">Hợp tác bác ái, cứu trợ thiên tai, bếp ăn tình thương liên tôn — hiệp
+                                nhất trong việc phục vụ con người.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="su-mang">
+                    <h2 class="font-display text-2xl text-crimson mt-12 mb-6 flex items-center gap-3">
+                        <span
+                            class="bg-gold text-white w-10 h-10 rounded-full flex items-center justify-center text-lg">2.2</span>
+                        Sứ Mạng Loan Báo Tin Mừng: Tầm Nhìn 2025
+                    </h2>
+
+                    <p class="leading-relaxed mb-6">
+                        Trong Thư Chung năm 2025, Hội đồng Giám mục Việt Nam nhấn mạnh rằng <strong>mọi Kitô hữu là Môn
+                            đệ thừa sai</strong>. Sứ mạng này không dành riêng cho giới tu sĩ, mà mỗi giáo dân, qua Bí
+                        tích Rửa tội, được sai đi vào các môi trường thế tục.
+                    </p>
+
+                    <div class="bg-crimson/10 border-l-4 border-crimson p-5 rounded-r-lg mb-6">
+                        <h4 class="font-serif font-semibold text-crimson mb-2">Cảnh báo về lối sống Kitô hữu nửa mùa
+                        </h4>
+                        <p class="text-sm">Thư chung cảnh báo về những tín hữu chỉ giữ đạo hình thức tham dự lễ nghi
+                            nhưng không để Tin Mừng thấm nhập vào lối sống. Chính lối sống nhị nguyên này là nguyên nhân
+                            lớn nhất khiến người ngoài cuộc có cái nhìn sai lệch về Công giáo.</p>
+                    </div>
+                </section>
+
+                <section id="di-dan">
+                    <h2 class="font-display text-2xl text-crimson mt-12 mb-6 flex items-center gap-3">
+                        <span
+                            class="bg-crimson text-white w-10 h-10 rounded-full flex items-center justify-center text-lg">2.3</span>
+                        Di Dân: Những Nhà Thừa Sai Của Niềm Hy Vọng
+                    </h2>
+
+                    <p class="leading-relaxed mb-6">
+                        Theo số liệu của Tổng cục Thống kê Việt Nam (2023), có khoảng <strong>6.4 triệu người di cư nội
+                            địa</strong> và hơn <strong>500,000 lao động xuất khẩu</strong> mỗi năm. Hiện tượng di dân
+                        đặt ra cả thách đố lẫn cơ hội cho sứ mạng loan báo Tin Mừng.
+                    </p>
+
+                    <div class="blockquote-scripture my-8 p-6 pl-8 rounded-r-lg italic font-serif">
+                        "Truyền đạo chính là sống căn tính Kitô hữu như men trong bột."
+                        <div class="text-sm text-gold mt-2 not-italic">— HĐGMVN, Thư chung 2025</div>
+                    </div>
+                </section>
+
+                <!-- Section 2.4: Giáo Hội Hành Động -->
+                <section id="giao-hoi-hanh-dong">
+                    <h2 class="font-display text-2xl text-crimson mt-12 mb-6 flex items-center gap-3">
+                        <span
+                            class="bg-gold text-white w-10 h-10 rounded-full flex items-center justify-center text-lg">2.4</span>
+                        Giáo Hội Hành Động: Yêu Thương Bằng Việc Làm Cụ Thể
+                    </h2>
+
+                    <p class="leading-relaxed mb-6">
+                        Giáo hội Công giáo tại Việt Nam không chỉ rao giảng tình yêu, mà còn <strong>thể hiện tình yêu
+                            qua hành động bác ái cụ thể</strong>. Theo số liệu từ AsiaNews và Agenzia Fides (2019-2024),
+                        Giáo hội địa phương đang vận hành một mạng lưới bác ái xã hội ấn tượng:
+                    </p>
+
+                    <!-- Statistics Grid -->
+                    <div class="grid md:grid-cols-3 gap-4 my-8">
+                        <div class="bg-gradient-to-br from-crimson/5 to-gold/5 p-5 rounded-xl border border-gold/20">
+                            <div class="text-3xl font-bold text-crimson mb-2">635</div>
+                            <p class="text-sm text-charcoal/80"><strong>Cơ sở bác ái xã hội</strong> do Giáo hội quản lý
+                                trên toàn quốc</p>
+                        </div>
+                        <div class="bg-gradient-to-br from-crimson/5 to-gold/5 p-5 rounded-xl border border-gold/20">
+                            <div class="text-3xl font-bold text-crimson mb-2">1,500</div>
+                            <p class="text-sm text-charcoal/80"><strong>Trường mầm non</strong> do các dòng tu và giáo
+                                dân điều hành</p>
+                        </div>
+                        <div class="bg-gradient-to-br from-crimson/5 to-gold/5 p-5 rounded-xl border border-gold/20">
+                            <div class="text-3xl font-bold text-crimson mb-2">144</div>
+                            <p class="text-sm text-charcoal/80"><strong>Phòng khám và cơ sở y tế</strong> phục vụ người
+                                nghèo</p>
+                        </div>
+                        <div class="bg-gradient-to-br from-crimson/5 to-gold/5 p-5 rounded-xl border border-gold/20">
+                            <div class="text-3xl font-bold text-crimson mb-2">212</div>
+                            <p class="text-sm text-charcoal/80"><strong>Trung tâm cho người khuyết tật</strong> và người
+                                cao tuổi</p>
+                        </div>
+                        <div class="bg-gradient-to-br from-crimson/5 to-gold/5 p-5 rounded-xl border border-gold/20">
+                            <div class="text-3xl font-bold text-crimson mb-2">82</div>
+                            <p class="text-sm text-charcoal/80"><strong>Trung tâm dạy nghề</strong> cho thanh niên</p>
+                        </div>
+                        <div class="bg-gradient-to-br from-crimson/5 to-gold/5 p-5 rounded-xl border border-gold/20">
+                            <div class="text-3xl font-bold text-crimson mb-2">+1 triệu</div>
+                            <p class="text-sm text-charcoal/80"><strong>Tăng trưởng tín đồ</strong> kể từ năm 2019</p>
+                        </div>
+                    </div>
+
+                    <h3 class="font-serif text-lg font-semibold text-charcoal mt-8 mb-4">Phục vụ không phân biệt tôn
+                        giáo</h3>
+
+                    <p class="leading-relaxed mb-6">
+                        Điểm nổi bật là tất cả các cơ sở bác ái này đều <strong>phục vụ mọi người không phân biệt tôn
+                            giáo</strong>. Tại các vùng sâu vùng xa, các nữ tu và tình nguyện viên Công giáo là những
+                        người đầu tiên đến giúp đỡ khi thiên tai xảy ra — đây là minh chứng sống động cho châm ngôn
+                        <em>"Yêu thương bằng hành động hơn lời nói"</em>.
+                    </p>
+
+                    <div class="bg-gradient-to-br from-crimson/5 to-gold/5 p-6 rounded-xl border border-gold/20">
+                        <h4 class="font-serif font-semibold text-crimson mb-3">Hệ quả mục vụ</h4>
+                        <p class="leading-relaxed">
+                            Mạng lưới bác ái này là <strong>"bằng chứng sống"</strong> của đức tin được thực hành. Khi
+                            người Phật tử hay người không tôn giáo thấy các Kitô hữu phục vụ vô điều kiện, họ không cần
+                            nghe những bài giáo lý dài dòng — họ đã <em>"thấy"</em> Tin Mừng đang sống. Đây là nền tảng
+                            của đối thoại liên tôn hiệu quả tại Việt Nam.
+                        </p>
+                    </div>
+                </section>
+
+                <!-- APA References -->
+                <section id="tham-khao" class="apa-references">
+                    <h3>📚 Tài Liệu Tham Khảo</h3>
+                    <div class="apa-reference-item">
+                        Government Committee for Religious Affairs [GCRA]. (2023). <em>White Book on Religion in
+                            Vietnam</em>. Hanoi: GCRA.
+                    </div>
+                    <div class="apa-reference-item">
+                        Hội đồng Giám mục Việt Nam [HĐGMVN]. (2025). <em>Thư chung năm 2025: Sứ mạng loan báo Tin
+                            Mừng</em>. Hà Nội: HĐGMVN.
+                    </div>
+                    <div class="apa-reference-item">
+                        Second Vatican Council. (1965). <em>Nostra Aetate: Declaration on the relation of the Church to
+                            non-Christian religions</em>. Vatican Press.
+                    </div>
+                    <div class="apa-reference-item">
+                        Tổng cục Thống kê Việt Nam. (2023). <em>Niên giám thống kê 2022</em>. Hà Nội: Nhà xuất bản Thống
+                        kê.
+                    </div>
+                    <div class="apa-reference-item">
+                        U.S. Department of State. (2023). <em>2022 Report on International Religious Freedom:
+                            Vietnam</em>. Washington, DC.
+                    </div>
+                    <div class="apa-reference-item">
+                        AsiaNews. (2019). <em>Vietnam: Catholic Church manages 635 social structures for all</em>.
+                        AsiaNews.it.
+                    </div>
+                    <div class="apa-reference-item">
+                        Agenzia Fides. (2024). <em>Vietnam: Church's educational programs build long-term
+                            relationships</em>. Fides Service.
+                    </div>
+                </section>
+
+                <!-- Navigation -->
+                <div class="flex justify-between items-center mt-12 pt-8 border-t border-gold/20">
+                    <a href="kinh-thanh.html"
+                        class="flex items-center gap-2 text-charcoal/70 hover:text-crimson transition"><span>←</span>
+                        Phần I: Kinh Thánh</a>
+                    <a href="loai-tru.html"
+                        class="flex items-center gap-2 bg-crimson text-white px-5 py-2 rounded-lg hover:bg-crimson/90 transition">Phần
+                        III: Loại Trừ <span>→</span></a>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-charcoal text-white py-12 mt-12">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <p class="font-serif text-lg md:text-xl italic text-white/90 leading-relaxed">
+                "Không có người ngoài cuộc trong Vương quốc của Thiên Chúa, chỉ có những người anh em mà chúng ta chưa
+                kịp nhận ra."
+            </p>
+            <div class="mt-8 pt-6 border-t border-white/10 text-sm text-white/60">
+                © 2026 | Đức Tin và Người Ngoài Cuộc
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+    <script>
+        const ctx = document.getElementById('religionChart');
+        if (ctx) {
+            new Chart(ctx.getContext('2d'), {
+                type: 'doughnut',
+                data: {
+                    labels: ['Phật giáo (13.3%)', 'Công giáo (6.6%)', 'Cao Đài (1.1%)', 'Tin Lành (1.0%)', 'Hòa Hảo (1.4%)', 'Khác (3.6%)', 'Không tôn giáo (73%)'],
+                    datasets: [{ data: [13.3, 6.6, 1.1, 1.0, 1.4, 3.6, 73], backgroundColor: ['#C5A059', '#781D1D', '#68D391', '#4A5568', '#F6AD55', '#9F7AEA', '#CBD5E0'], borderWidth: 2, borderColor: '#F9F7F2' }]
+                },
+                options: { responsive: true, plugins: { legend: { position: 'bottom', labels: { font: { family: 'Inter', size: 10 }, padding: 12, usePointStyle: true } } } }
+            });
+        }
+    </script>
+</body>
+
+</html>

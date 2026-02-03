@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phần I: Nền Tảng Kinh Thánh | Đức Tin và Người Ngoài Cuộc</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Noto+Serif:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600&family=Cinzel:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { parchment: '#F9F7F2', crimson: '#781D1D', gold: '#C5A059', charcoal: '#333333', cream: '#FAF8F3' },
+                    fontFamily: { 'serif': ['Noto Serif', 'serif'], 'display': ['Cinzel', 'serif'], 'heading': ['Playfair Display', 'serif'], 'sans': ['Be Vietnam Pro', 'Inter', 'sans-serif'], 'vietnamese': ['Be Vietnam Pro', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="font-sans text-charcoal">
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar fixed top-0 left-0 right-0 z-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex items-center justify-between h-16">
+                <a href="index.html" class="flex items-center gap-2"><span class="text-gold text-2xl">✝</span><span
+                        class="font-heading text-crimson font-bold hidden sm:inline">Đức Tin & Người Ngoài
+                        Cuộc</span></a>
+                <div class="hidden md:flex items-center gap-6">
+                    <a href="dan-nhap.html" class="nav-link text-sm font-medium">Dẫn Nhập</a>
+                    <a href="kinh-thanh.html" class="nav-link active text-sm font-medium">Kinh Thánh</a>
+                    <a href="viet-nam.html" class="nav-link text-sm font-medium">Việt Nam</a>
+                    <a href="loai-tru.html" class="nav-link text-sm font-medium">Loại Trừ</a>
+                    <a href="gap-go.html" class="nav-link text-sm font-medium">Gặp Gỡ</a>
+                    <a href="ket-luan.html" class="nav-link text-sm font-medium">Kết Luận</a>
+                </div>
+                <button id="mobileMenuToggle" class="md:hidden p-2 text-crimson"><svg class="w-6 h-6" fill="none"
+                        stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16M4 18h16" />
+                    </svg></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenuOverlay" class="mobile-menu-overlay"></div>
+    <div id="mobileMenu" class="mobile-menu p-6">
+        <div class="flex items-center justify-between mb-8">
+            <div class="flex items-center gap-2">
+                <span class="text-gold text-xl">✝</span>
+                <span class="font-heading text-crimson font-bold text-lg">Đức Tin & Người Ngoài Cuộc</span>
+            </div>
+            <button id="mobileMenuClose" class="p-2 text-charcoal hover:text-crimson">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                </svg>
+            </button>
+        </div>
+        <nav class="space-y-4">
+            <a href="dan-nhap.html" class="block py-2 text-charcoal hover:text-crimson font-medium">Dẫn Nhập</a>
+            <a href="kinh-thanh.html" class="block py-2 text-crimson font-medium">Kinh Thánh</a>
+            <a href="viet-nam.html" class="block py-2 text-charcoal hover:text-crimson font-medium">Việt Nam</a>
+            <a href="loai-tru.html" class="block py-2 text-charcoal hover:text-crimson font-medium">Loại Trừ</a>
+            <a href="gap-go.html" class="block py-2 text-charcoal hover:text-crimson font-medium">Gặp Gỡ</a>
+            <a href="ket-luan.html" class="block py-2 text-charcoal hover:text-crimson font-medium">Kết Luận</a>
+        </nav>
+    </div>
+
+    <!-- Page Header -->
+    <header class="pt-24 pb-12 px-6 bg-gradient-to-b from-cream to-parchment">
+        <div class="max-w-4xl mx-auto text-center">
+
+            <h1 class="font-heading text-4xl md:text-5xl text-crimson mb-4"
+                style="font-family: 'Playfair Display', serif;">Nền Tảng Kinh Thánh và Thần Học</h1>
+            <p class="text-charcoal/70 font-serif italic">Về Sự Khác Biệt và Người Lạ trong Thánh Kinh</p>
+        </div>
+    </header>
+
+    <!-- Content with Sidebar -->
+    <main class="px-6 py-12">
+        <div class="content-with-sidebar">
+            <!-- Sidebar TOC -->
+            <aside class="hidden lg:block">
+                <nav class="content-sidebar-toc bg-white/50 rounded-xl p-4">
+                    <h4 class="font-display text-sm text-crimson mb-4 uppercase tracking-wide">Nội Dung</h4>
+                    <a href="#anh-sang" class="active">1.1 Ánh sáng và Bóng tối</a>
+                    <a href="#samari">1.2 Người Samari nhân hậu</a>
+                    <a href="#nhap-the">1.3 Mầu nhiệm Nhập Thể</a>
+                    <a href="#hanh-dong">1.4 Thần học Hành động</a>
+                    <a href="#tham-khao">Tài liệu tham khảo</a>
+                </nav>
+            </aside>
+
+            <!-- Main Content -->
+            <article class="prose-academic max-w-none">
+                <p class="drop-cap leading-relaxed mb-6 text-lg">
+                    Sự phân định giữa chúng ta và họ, giữa người trong cuộc và kẻ ngoài cuộc không phải là một
+                    hiện tượng mới. Tuy nhiên, mạc khải Kitô giáo đã thực hiện một cuộc cách mạng triệt để trong việc
+                    tái định nghĩa các ranh giới này, mở ra một viễn cảnh hoàn toàn mới về tình huynh đệ phổ quát.
+                </p>
+
+                <section id="anh-sang">
+                    <h2 class="font-display text-2xl text-crimson mt-12 mb-6 flex items-center gap-3">
+                        <span
+                            class="bg-crimson text-white w-10 h-10 rounded-full flex items-center justify-center text-lg">1.1</span>
+                        Thần Học về Ánh Sáng và Bóng Tối
+                    </h2>
+
+                    <p class="leading-relaxed mb-6">
+                        Trước khi xét đến các khác biệt mang tính xã hội học, Kinh Thánh, đặc biệt là văn chương Gioan,
+                        đề cập đến một sự khác biệt căn bản hơn: sự khác biệt về định hướng hiện sinh giữa <strong>Ánh
+                            sáng</strong> và <strong>Bóng tối</strong>. Theo Brown (1966), đây là một trong những chủ đề
+                        thần học trung tâm của Tin Mừng Gioan.
+                    </p>
+
+                    <div class="blockquote-scripture my-8 p-6 pl-8 rounded-r-lg italic font-serif text-lg">
+                        "Thiên Chúa sai Con của Người đến thế gian không phải để thiết lập một tòa án xét xử, mà là để
+                        cứu độ."
+                        <div class="text-sm text-gold mt-2 not-italic">— Ga 3, 16-21</div>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 gap-6 mb-8">
+                        <div class="bg-charcoal/5 p-6 rounded-xl">
+                            <h3 class="font-serif font-semibold text-crimson mb-3">Bản chất của Bóng tối</h3>
+                            <p class="text-sm leading-relaxed">Những người làm điều ác ghét ánh sáng không phải vì bản
+                                chất ánh sáng đáng ghét, mà vì ánh sáng có khả năng <strong>phơi bày</strong> các hành
+                                vi và ý đồ đen tối. Định kiến thường là cơ chế phòng vệ của bóng tối để bảo vệ cái tôi
+                                giả tạo (Koester, 2003).</p>
+                        </div>
+                        <div class="bg-gold/10 p-6 rounded-xl">
+                            <h3 class="font-serif font-semibold text-gold mb-3">Hành trình về phía Ánh sáng</h3>
+                            <p class="text-sm leading-relaxed">Người sống theo sự thật tự nguyện đến cùng ánh sáng.
+                                Điều này gợi mở một cái nhìn thần học bao dung: một người ngoài cuộc về mặt tôn giáo
+                                nhưng sống theo lương tâm ngay thẳng có thể đang thuộc về <strong>"Ban Ngày"</strong>
+                                của Thiên Chúa.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="samari">
+                    <h2 class="font-display text-2xl text-crimson mt-12 mb-6 flex items-center gap-3">
+                        <span
+                            class="bg-gold text-white w-10 h-10 rounded-full flex items-center justify-center text-lg">1.2</span>
+                        Dụ Ngôn Người Samari Nhân Hậu
+                    </h2>
+
+                    <p class="leading-relaxed mb-6">
+                        Không có đoạn văn Kinh Thánh nào thách thức tư duy "người trong cuộc/người ngoài cuộc" mạnh mẽ
+                        hơn dụ ngôn Người Samari nhân hậu <em>(Lc 10, 25-37)</em>. Để hiểu hết sức nặng của dụ ngôn này,
+                        cần đặt nó vào bối cảnh xã hội Do Thái thế kỷ I, nơi người Samari bị xem là những kẻ lai căng,
+                        lạc giáo, và ô uế (Jeremias, 1972).
+                    </p>
+
+                    <div class="blockquote-scripture my-8 p-6 pl-8 rounded-r-lg italic font-serif text-lg">
+                        "Đức Giáo Hoàng Phanxicô, trong thông điệp Fratelli Tutti, đã chọn dụ ngôn này làm biểu tượng
+                        (icon) để soi sáng vấn đề tình huynh đệ nhân loại."
+                        <div class="text-sm text-gold mt-2 not-italic">— Francis, 2020, §56</div>
+                    </div>
+
+                    <div class="space-y-4 mb-8">
+                        <div class="bg-white p-5 rounded-xl shadow-lg border-l-4 border-crimson">
+                            <h4 class="font-serif font-semibold text-crimson mb-2">Sự đảo ngược của Chúa Giêsu</h4>
+                            <p class="text-sm">Khi người thông luật hỏi "Ai là anh em của tôi?", ông ta đang tìm kiếm
+                                một giới hạn. Chúa Giêsu đã từ chối trả lời câu hỏi mang tính loại trừ đó và hỏi ngược
+                                lại: <strong>"Ai đã tỏ ra là người anh em?"</strong> chuyển từ tư duy phòng thủ sang
+                                tư duy chủ động yêu thương.</p>
+                        </div>
+                        <div class="bg-white p-5 rounded-xl shadow-lg border-l-4 border-gold">
+                            <h4 class="font-serif font-semibold text-gold mb-2">Sự sụp đổ của các phạm trù tôn giáo</h4>
+                            <p class="text-sm">Thầy tư tế và thầy Lê-vi những đại diện ưu tú của "người trong cuộc"
+                                đã bỏ đi. Ngược lại, chính người Samari <strong>kẻ bị coi là "rác rưởi" của đức tin
+                                    chính thống</strong> lại là người duy nhất thực thi lòng thương xót.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="nhap-the">
+                    <h2 class="font-display text-2xl text-crimson mt-12 mb-6 flex items-center gap-3">
+                        <span
+                            class="bg-crimson text-white w-10 h-10 rounded-full flex items-center justify-center text-lg">1.3</span>
+                        Mầu Nhiệm Nhập Thể và Định Kiến Nguồn Gốc
+                    </h2>
+
+                    <p class="leading-relaxed mb-6">
+                        Định kiến không chỉ hướng về người lạ, mà còn hướng về sự bình thường của Thiên Chúa. Sự nhập
+                        thể của Đức Giêsu là một thách đố lớn đối với tư duy tôn giáo thời bấy giờ, như học giả N.T.
+                        Wright (1996) đã phân tích trong nghiên cứu về bối cảnh Do Thái thế kỷ I.
+                    </p>
+
+                    <div class="blockquote-scripture my-8 p-6 pl-8 rounded-r-lg italic font-serif text-lg">
+                        "Ông này chẳng phải là con ông Giuse đó sao?"
+                        <div class="text-sm text-gold mt-2 not-italic"> Người Do Thái vấp phạm vì nguồn gốc của Ngài
+                            (Ga 6, 42)</div>
+                    </div>
+
+                    <div class="bg-gradient-to-br from-crimson/5 to-gold/5 p-6 rounded-xl border border-gold/20">
+                        <h4 class="font-serif font-semibold text-crimson mb-3">Hệ quả thần học</h4>
+                        <p class="leading-relaxed">
+                            Đức tin đích thực đòi hỏi sự <strong>khiêm tốn</strong> để phá vỡ các định kiến đóng khung
+                            Thiên Chúa vào các mong đợi của con người. Nếu chúng ta chỉ tìm kiếm Thiên Chúa nơi những gì
+                            vĩ đại, chúng ta sẽ trở thành những người ngoài cuộc đối với ân sủng. <strong>Đức tin là
+                                sự mở rộng tâm trí</strong> để đón nhận sự bất ngờ của Thiên Chúa nơi những người anh em
+                            bé nhỏ nhất.
+                        </p>
+                    </div>
+                </section>
+
+                <!-- Section 1.4: Thần Học Hành Động -->
+                <section id="hanh-dong">
+                    <h2 class="font-display text-2xl text-crimson mt-12 mb-6 flex items-center gap-3">
+                        <span
+                            class="bg-crimson text-white w-10 h-10 rounded-full flex items-center justify-center text-lg">1.4</span>
+                        Thần Học Hành Động: Đức Tin Không Việc Làm Là Đức Tin Chết
+                    </h2>
+
+                    <p class="leading-relaxed mb-6">
+                        Thần học Kitô giáo không bao giờ tách rời đức tin và hành động. Thư thánh Giacôbê (2,14-17)
+                        khẳng định: <em>"Đức tin không có việc làm là đức tin chết."</em> Thánh Thomas Aquinas định
+                        nghĩa tình yêu là <strong>"velle bonum alicui"</strong> muốn điều tốt cho người khác và hành
+                        động để thực hiện điều tốt đó (Summa Theologiae, I-II, q.26). Yêu thương không chỉ là cảm xúc,
+                        mà là ý chí dẫn đến hành động cụ thể.
+                    </p>
+
+                    <div class="blockquote-scripture my-8 p-6 pl-8 rounded-r-lg italic font-serif text-lg">
+                        "Anh em thân mến, đức tin mà không có hành động thì nào có ích gì? [...] Đức tin không có hành
+                        động là đức tin chết."
+                        <div class="text-sm text-gold mt-2 not-italic">— Gc 2, 14.17</div>
+                    </div>
+
+                    <h3 class="font-serif text-lg font-semibold text-charcoal mt-8 mb-4">Bằng chứng thống kê: Đức tin
+                        sinh hoa trái</h3>
+
+                    <p class="leading-relaxed mb-6">
+                        Nghiên cứu xã hội đương đại xác nhận mối liên hệ mật thiết giữa cam kết đức tin và hành động bác
+                        ái. Các số liệu cho thấy những người sống đức tin thực hành là những người hành động nhiều nhất:
+                    </p>
+
+                    <!-- Statistics Cards -->
+                    <div class="grid md:grid-cols-2 gap-4 my-8">
+                        <div class="bg-gradient-to-br from-crimson/5 to-gold/5 p-5 rounded-xl border border-gold/20">
+                            <div class="text-3xl font-bold text-crimson mb-2">75%</div>
+                            <p class="text-sm text-charcoal/80">Người đi lễ thường xuyên có <strong>khả năng quyên góp
+                                    cao hơn 75%</strong> so với người không đi lễ (ECFA, 2024)</p>
+                        </div>
+                        <div class="bg-gradient-to-br from-crimson/5 to-gold/5 p-5 rounded-xl border border-gold/20">
+                            <div class="text-3xl font-bold text-crimson mb-2">11%</div>
+                            <p class="text-sm text-charcoal/80">Kitô hữu UK cam kết quyên góp <strong>11% thu
+                                    nhập</strong> cho từ thiện, gấp 5 lần mức trung bình quốc gia (Evangelical Focus,
+                                2025)</p>
+                        </div>
+                        <div class="bg-gradient-to-br from-crimson/5 to-gold/5 p-5 rounded-xl border border-gold/20">
+                            <div class="text-3xl font-bold text-crimson mb-2">94%</div>
+                            <p class="text-sm text-charcoal/80"><strong>94% người Mỹ gắn bó với Kinh Thánh</strong> đóng
+                                góp từ thiện, với mức trung bình $2,000/năm (Barna, 2023)</p>
+                        </div>
+                        <div class="bg-gradient-to-br from-crimson/5 to-gold/5 p-5 rounded-xl border border-gold/20">
+                            <div class="text-3xl font-bold text-crimson mb-2">74%</div>
+                            <p class="text-sm text-charcoal/80">Người có tôn giáo có <strong>khả năng tình nguyện cao
+                                    hơn 74%</strong> so với người không tôn giáo (Australian Productivity Commission)
+                            </p>
+                        </div>
+                    </div>
+
+                    <h3 class="font-serif text-lg font-semibold text-charcoal mt-8 mb-4">Chứng từ Giáo hội sơ khai</h3>
+
+                    <p class="leading-relaxed mb-6">
+                        Tertullian (khoảng 197 CN) tường thuật lời người ngoại đạo nhận xét về các Kitô hữu tiên khởi:
+                        <em>"Hãy xem họ yêu thương nhau thế nào!"</em> (Apologeticus, 39). Hoàng đế Julian the Apostate
+                        (thế kỷ IV), dù muốn phục hồi đa thần giáo, phải thừa nhận: <em>"Những người vô thần Galilee
+                            [tức Kitô hữu] không chỉ nuôi người nghèo của họ, mà còn nuôi cả người nghèo của chúng
+                            ta."</em>
+                    </p>
+
+                    <div class="bg-gradient-to-br from-crimson/5 to-gold/5 p-6 rounded-xl border border-gold/20">
+                        <h4 class="font-serif font-semibold text-crimson mb-3">Hệ quả mục vụ</h4>
+                        <p class="leading-relaxed">
+                            Đức tin đích thực không dừng lại ở việc tin mà phải được thể hiện qua <strong>hành động
+                                yêu thương cụ thể</strong>. Như thánh Gioan khẳng định: <em>"Chúng ta đừng yêu thương
+                                nơi đầu môi chót lưỡi, nhưng phải yêu thương cách chân thật và bằng việc làm"</em> (1 Ga
+                            3,18). Đây là tiêu chuẩn phân định đức tin sống động với đức tin chết và cũng là thước đo
+                            để nhận ra người trong cuộc thực sự của Nước Trời.
+                        </p>
+                    </div>
+                </section>
+
+                <!-- APA References -->
+                <section id="tham-khao" class="apa-references">
+                    <h3>📚 Tài Liệu Tham Khảo</h3>
+                    <div class="apa-reference-item">
+                        Brown, R. E. (1966). <em>The Gospel according to John (I-XII)</em>. Anchor Bible Commentary. New
+                        York: Doubleday.
+                    </div>
+                    <div class="apa-reference-item">
+                        Francis. (2020). <em>Fratelli Tutti: On fraternity and social friendship</em>. Vatican Press.
+                    </div>
+                    <div class="apa-reference-item">
+                        Jeremias, J. (1972). <em>The parables of Jesus</em> (2nd ed.). New York: Charles Scribner's
+                        Sons.
+                    </div>
+                    <div class="apa-reference-item">
+                        Koester, C. R. (2003). <em>Symbolism in the Fourth Gospel: Meaning, mystery, community</em> (2nd
+                        ed.). Minneapolis: Fortress Press.
+                    </div>
+                    <div class="apa-reference-item">
+                        Wright, N. T. (1996). <em>Jesus and the victory of God</em>. Christian Origins and the Question
+                        of God, Vol. 2. Minneapolis: Fortress Press.
+                    </div>
+                    <div class="apa-reference-item">
+                        Aquinas, T. (1265-1274). <em>Summa Theologiae</em>, I-II, q.26. English translation available at
+                        New Advent.
+                    </div>
+                    <div class="apa-reference-item">
+                        ECFA. (2024). <em>State of giving report: Religious giving trends</em>. Evangelical Council for
+                        Financial Accountability.
+                    </div>
+                    <div class="apa-reference-item">
+                        Evangelical Focus. (2025). UK Christians donate 11% of income to charity, study finds.
+                        <em>Evangelical Focus</em>.
+                    </div>
+                    <div class="apa-reference-item">
+                        Tertullian. (c. 197). <em>Apologeticus</em>, Chapter 39.
+                    </div>
+                </section>
+
+                <!-- Navigation -->
+                <div class="flex justify-between items-center mt-12 pt-8 border-t border-gold/20">
+                    <a href="dan-nhap.html"
+                        class="flex items-center gap-2 text-charcoal/70 hover:text-crimson transition"><span>←</span>
+                        Dẫn Nhập</a>
+                    <a href="viet-nam.html"
+                        class="flex items-center gap-2 bg-crimson text-white px-5 py-2 rounded-lg hover:bg-crimson/90 transition">Phần
+                        II: Việt Nam <span>→</span></a>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-charcoal text-white py-12 mt-12">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <p class="font-serif text-lg md:text-xl italic text-white/90 leading-relaxed">
+                "Không có người ngoài cuộc trong Vương quốc của Thiên Chúa, chỉ có những người anh em mà chúng ta chưa
+                kịp nhận ra."
+            </p>
+            <div class="mt-8 pt-6 border-t border-white/10 text-sm text-white/60">
+                © 2026 | Đức Tin và Người Ngoài Cuộc
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

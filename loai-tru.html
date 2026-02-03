@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phần III: Các Hình Thức Loại Trừ | Đức Tin và Người Ngoài Cuộc</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Noto+Serif:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600&family=Cinzel:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        tailwind.config = {
+            theme: { extend: { colors: { parchment: '#F9F7F2', crimson: '#781D1D', gold: '#C5A059', charcoal: '#333333', cream: '#FAF8F3' }, fontFamily: { 'serif': ['Noto Serif', 'serif'], 'display': ['Cinzel', 'serif'], 'heading': ['Playfair Display', 'serif'], 'sans': ['Be Vietnam Pro', 'Inter', 'sans-serif'], 'vietnamese': ['Be Vietnam Pro', 'sans-serif'] } } }
+        }
+    </script>
+</head>
+
+<body class="font-sans text-charcoal">
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar fixed top-0 left-0 right-0 z-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex items-center justify-between h-16">
+                <a href="index.html" class="flex items-center gap-2"><span class="text-gold text-2xl">✝</span><span
+                        class="font-heading text-crimson font-bold hidden sm:inline">Đức Tin & Người Ngoài
+                        Cuộc</span></a>
+                <div class="hidden md:flex items-center gap-6">
+                    <a href="dan-nhap.html" class="nav-link text-sm font-medium">Dẫn Nhập</a>
+                    <a href="kinh-thanh.html" class="nav-link text-sm font-medium">Kinh Thánh</a>
+                    <a href="viet-nam.html" class="nav-link text-sm font-medium">Việt Nam</a>
+                    <a href="loai-tru.html" class="nav-link active text-sm font-medium">Loại Trừ</a>
+                    <a href="gap-go.html" class="nav-link text-sm font-medium">Gặp Gỡ</a>
+                    <a href="ket-luan.html" class="nav-link text-sm font-medium">Kết Luận</a>
+                </div>
+                <button id="mobileMenuToggle" class="md:hidden p-2 text-crimson"><svg class="w-6 h-6" fill="none"
+                        stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16M4 18h16" />
+                    </svg></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenuOverlay" class="mobile-menu-overlay"></div>
+    <div id="mobileMenu" class="mobile-menu p-6">
+        <div class="flex items-center justify-between mb-8">
+            <div class="flex items-center gap-2">
+                <span class="text-gold text-xl">✝</span>
+                <span class="font-heading text-crimson font-bold text-lg">Đức Tin & Người Ngoài Cuộc</span>
+            </div>
+            <button id="mobileMenuClose" class="p-2 text-charcoal hover:text-crimson">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                </svg>
+            </button>
+        </div>
+        <nav class="space-y-4">
+            <a href="dan-nhap.html" class="block py-2 text-charcoal hover:text-crimson font-medium">Dẫn Nhập</a>
+            <a href="kinh-thanh.html" class="block py-2 text-charcoal hover:text-crimson font-medium">Kinh Thánh</a>
+            <a href="viet-nam.html" class="block py-2 text-charcoal hover:text-crimson font-medium">Việt Nam</a>
+            <a href="loai-tru.html" class="block py-2 text-crimson font-medium">Loại Trừ</a>
+            <a href="gap-go.html" class="block py-2 text-charcoal hover:text-crimson font-medium">Gặp Gỡ</a>
+            <a href="ket-luan.html" class="block py-2 text-charcoal hover:text-crimson font-medium">Kết Luận</a>
+        </nav>
+    </div>
+
+    <!-- Page Header -->
+    <header class="pt-24 pb-12 px-6 bg-gradient-to-b from-cream to-parchment">
+        <div class="max-w-4xl mx-auto text-center">
+
+            <h1 class="font-heading text-4xl md:text-5xl text-crimson mb-4"
+                style="font-family: 'Playfair Display', serif;">Các Hình Thức Loại Trừ</h1>
+            <p class="text-charcoal/70 font-serif italic">Giải Phẫu "Người Ngoài Cuộc" Trong Giáo Hội và Xã Hội</p>
+        </div>
+    </header>
+
+    <!-- Content with Sidebar -->
+    <main class="px-6 py-12">
+        <div class="content-with-sidebar">
+            <!-- Sidebar TOC -->
+            <aside class="hidden lg:block">
+                <nav class="content-sidebar-toc bg-white/50 rounded-xl p-4">
+                    <h4 class="font-display text-sm text-crimson mb-4 uppercase tracking-wide">Nội Dung</h4>
+                    <a href="#nguoi-la" class="active">3.1 Người lạ (Strangers)</a>
+                    <a href="#ly-di">3.2 Người ly dị tái hôn</a>
+                    <a href="#gioi-tre">3.3 Giới trẻ</a>
+                    <a href="#tin-gia">3.4 Nạn nhân tin giả</a>
+                    <a href="#tam-ly">3.5 Tâm lý học loại trừ</a>
+                    <a href="#tham-khao">Tài liệu tham khảo</a>
+                </nav>
+            </aside>
+
+            <!-- Main Content -->
+            <article class="prose-academic max-w-none">
+                <p class="drop-cap leading-relaxed mb-6 text-lg">
+                    Thông điệp <em>Fratelli Tutti</em> (2020) của Đức Giáo Hoàng Phanxicô đã chỉ ra rằng xã hội hiện đại
+                    đang vận hành theo một văn hóa loại trừ nơi con người bị xem như vật phẩm dùng một lần, và các
+                    nhóm yếu thế bị đẩy ra ngoài lề. Trong cộng đoàn Giáo hội, sự loại trừ này có thể tinh vi hơn nhưng
+                    không kém phần đau đớn.
+                </p>
+
+                <!-- Statistics Box -->
+                <div class="grid md:grid-cols-3 gap-4 mb-10">
+                    <div class="stat-box">
+                        <div class="stat-value">281</div>
+                        <div class="stat-label">Triệu di dân toàn cầu</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-value">40%</div>
+                        <div class="stat-label">Giới trẻ rời bỏ đức tin</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-value">~50%</div>
+                        <div class="stat-label">Người tiếp xúc tin giả</div>
+                    </div>
+                </div>
+
+                <section id="nguoi-la">
+                    <h2 class="font-display text-2xl text-crimson mt-12 mb-6 flex items-center gap-3">
+                        <span
+                            class="bg-crimson text-white w-10 h-10 rounded-full flex items-center justify-center text-lg">3.1</span>
+                        Người Lạ (Strangers): Tha Nhân Trong Chính Cộng Đoàn
+                    </h2>
+
+                    <p class="leading-relaxed mb-6">
+                        Theo Liên Hợp Quốc (2023), có khoảng <strong>281 triệu người di cư quốc tế</strong>, trong đó có
+                        hàng triệu Kitô hữu. Tại Việt Nam, với 6.4 triệu người di cư nội địa, nhiều tín hữu trở thành
+                        người lạ ngay trong giáo xứ mới.
+                    </p>
+
+                    <div class="blockquote-scripture my-8 p-6 pl-8 rounded-r-lg italic font-serif text-lg">
+                        "Họ có thể tham dự Thánh lễ, nhưng vẫn cảm thấy mình là 'khách' hơn là 'thành viên gia đình'.
+                        Các nhóm kín, sự thiên vị người địa phương trong các vai trò phụng vụ, hoặc đơn giản là không ai
+                        quan tâm hỏi thăm."
+                        <div class="text-sm text-gold mt-2 not-italic">— Phân tích mục vụ</div>
+                    </div>
+
+                    <div class="bg-crimson/10 border-l-4 border-crimson p-5 rounded-r-lg mb-8">
+                        <h4 class="font-serif font-semibold text-crimson mb-2">💡 Gợi ý mục vụ</h4>
+                        <ul class="text-sm space-y-2">
+                            <li>• Thiết lập ban "Đón tiếp" chuyên trách cho người mới</li>
+                            <li>• Tổ chức các buổi gặp gỡ "Làm quen cộng đoàn" định kỳ</li>
+                            <li>• Chia sẻ danh sách liên lạc của các nhóm hội đoàn</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <section id="ly-di">
+                    <h2 class="font-display text-2xl text-crimson mt-12 mb-6 flex items-center gap-3">
+                        <span
+                            class="bg-gold text-white w-10 h-10 rounded-full flex items-center justify-center text-lg">3.2</span>
+                        Người Ly Dị Tái Hôn: Bị Loại Khỏi Bàn Tiệc
+                    </h2>
+
+                    <p class="leading-relaxed mb-6">
+                        Đây là một trong những hình thức loại trừ gây tranh cãi và đau đớn nhất, được Tông huấn
+                        <em>Amoris Laetitia</em> (2016) của Đức Giáo Hoàng Phanxicô đề cập trực tiếp. Theo thống kê Pew
+                        Research (2021), tỷ lệ ly hôn tại các nước Công giáo châu Âu dao động từ 40-60%.
+                    </p>
+
+                    <div class="grid md:grid-cols-2 gap-6 mb-8">
+                        <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-crimson">
+                            <h4 class="font-serif font-semibold text-crimson mb-2">Quan điểm truyền thống</h4>
+                            <p class="text-sm">Người ly dị tái hôn dân sự không được rước lễ vì đang sống trong tình
+                                trạng "ngoại hôn" theo giáo luật — họ bị xem như đang sống trong tội trọng liên tục.</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-gold">
+                            <h4 class="font-serif font-semibold text-gold mb-2">Ánh sáng từ Amoris Laetitia</h4>
+                            <p class="text-sm">Đức Phanxicô kêu gọi <strong>"biện phân từng trường hợp"</strong> thay vì
+                                áp dụng luật cách máy móc, nhấn mạnh rằng không ai bị loại trừ hoàn toàn khỏi đời sống
+                                Giáo hội.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="gioi-tre">
+                    <h2 class="font-display text-2xl text-crimson mt-12 mb-6 flex items-center gap-3">
+                        <span
+                            class="bg-crimson text-white w-10 h-10 rounded-full flex items-center justify-center text-lg">3.3</span>
+                        Giới Trẻ: Nones Và Sự Thờ Ơ Thiêng Liêng
+                    </h2>
+
+                    <p class="leading-relaxed mb-6">
+                        Theo nghiên cứu của Pew Research Center (2023), khoảng <strong>40% người trưởng thành dưới 30
+                            tuổi</strong> tại các nước phương Tây không liên kết với bất kỳ tôn giáo nào (Nones). Họ
+                        không chống đối — họ đơn giản thấy tôn giáo là <em>irrelevant</em> (không liên quan).
+                    </p>
+
+                    <div class="blockquote-scripture my-8 p-6 pl-8 rounded-r-lg italic font-serif">
+                        "Thế hệ Z không tìm kiếm câu trả lời cho những câu hỏi mà họ không hỏi. Giáo hội cần học cách
+                        hiện diện trong không gian sống của họ, không phải chờ họ đến với mình."
+                        <div class="text-sm text-gold mt-2 not-italic">— Phân tích thế hệ trẻ</div>
+                    </div>
+
+                    <div class="bg-gradient-to-br from-crimson/5 to-gold/5 p-6 rounded-xl border border-gold/20">
+                        <h4 class="font-serif font-semibold text-crimson mb-3">Các yếu tố dẫn đến sự xa rời</h4>
+                        <ul class="text-sm space-y-2 columns-2">
+                            <li>• Ngôn ngữ phụng vụ lỗi thời</li>
+                            <li>• Thiếu không gian chia sẻ thực</li>
+                            <li>• Bài giảng thiếu kết nối đời sống</li>
+                            <li>• Tiêu chuẩn kép của người lớn</li>
+                            <li>• Scandal trong Giáo hội</li>
+                            <li>• Giáo lý thiếu đối thoại</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <section id="tin-gia">
+                    <h2 class="font-display text-2xl text-crimson mt-12 mb-6 flex items-center gap-3">
+                        <span
+                            class="bg-gold text-white w-10 h-10 rounded-full flex items-center justify-center text-lg">3.4</span>
+                        Nạn Nhân Của Tin Giả: Bị Loại Trừ Bởi Thông Tin Sai Lệch
+                    </h2>
+
+                    <p class="leading-relaxed mb-6">
+                        Trong thời đại kỹ thuật số, một hình thức loại trừ mới đã xuất hiện: <strong>thông tin sai lệch
+                            về tôn giáo</strong>. Theo UNESCO (2023), khoảng <strong>50% người dùng internet</strong> đã
+                        tiếp xúc với tin giả về tôn giáo. Đức Giáo Hoàng Phanxicô gọi đây là tội ác chống lại sự thật.
+                    </p>
+
+                    <div class="space-y-4 mb-8">
+                        <div class="bg-white p-5 rounded-xl shadow-lg border-l-4 border-crimson">
+                            <h4 class="font-serif font-semibold text-crimson mb-2">Tin giả về nghi lễ Công giáo</h4>
+                            <p class="text-sm">Các video cắt ghép, thông tin xuyên tạc về Thánh lễ, hoặc những cáo buộc
+                                vô căn cứ về "nghi lễ bí mật" khiến người ngoài có cái nhìn sai lệch.</p>
+                        </div>
+                        <div class="bg-white p-5 rounded-xl shadow-lg border-l-4 border-gold">
+                            <h4 class="font-serif font-semibold text-gold mb-2">Tin giả từ chính nội bộ</h4>
+                            <p class="text-sm">Các nhóm Công giáo cực đoan lan truyền thông tin sai về các văn kiện
+                                chính thức, tạo ra sự chia rẽ và hiểu lầm trong chính cộng đoàn.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Section 3.5: Tâm Lý Học Loại Trừ -->
+                <section id="tam-ly">
+                    <h2 class="font-display text-2xl text-crimson mt-12 mb-6 flex items-center gap-3">
+                        <span
+                            class="bg-crimson text-white w-10 h-10 rounded-full flex items-center justify-center text-lg">3.5</span>
+                        Tâm Lý Học Của Sự Loại Trừ: Hậu Quả Nhìn Thấy Được
+                    </h2>
+
+                    <p class="leading-relaxed mb-6">
+                        Sự loại trừ tôn giáo không chỉ là vấn đề đạo đức, mà còn có <strong>hậu quả tâm lý nghiêm
+                            trọng</strong> được khoa học ghi nhận. Nghiên cứu từ NIH, University of Michigan và Pew
+                        Research cho thấy các tác động đáng lo ngại:
+                    </p>
+
+                    <!-- Research Statistics -->
+                    <div class="grid md:grid-cols-2 gap-4 my-8">
+                        <div class="bg-gradient-to-br from-crimson/5 to-gold/5 p-5 rounded-xl border border-gold/20">
+                            <div class="text-3xl font-bold text-crimson mb-2">27%</div>
+                            <p class="text-sm text-charcoal/80">Học sinh Úc gặp phân biệt tôn giáo trực tiếp, <strong>tỷ
+                                    lệ cao hơn ở thiểu số tôn giáo</strong> (NIH, 2023)</p>
+                        </div>
+                        <div class="bg-gradient-to-br from-crimson/5 to-gold/5 p-5 rounded-xl border border-gold/20">
+                            <div class="text-3xl font-bold text-crimson mb-2">183</div>
+                            <p class="text-sm text-charcoal/80"><strong>Quốc gia</strong> có chính phủ sách nhiễu các
+                                nhóm tôn giáo (Pew Research, 2021)</p>
+                        </div>
+                    </div>
+
+                    <h3 class="font-serif text-lg font-semibold text-charcoal mt-8 mb-4">🧠 Tác động tâm lý và xã hội
+                    </h3>
+
+                    <div class="space-y-4 mb-8">
+                        <div class="bg-white p-5 rounded-xl shadow-lg border-l-4 border-crimson">
+                            <h4 class="font-serif font-semibold text-crimson mb-2">Lo âu và trầm cảm</h4>
+                            <p class="text-sm">Người bị phân biệt tôn giáo có nguy cơ cao hơn mắc <strong>lo âu, trầm
+                                    cảm và PTSD</strong>. Họ cũng dễ tìm đến các cơ chế đối phó tiêu cực như lạm dụng
+                                chất (University of Michigan).</p>
+                        </div>
+                        <div class="bg-white p-5 rounded-xl shadow-lg border-l-4 border-gold">
+                            <h4 class="font-serif font-semibold text-gold mb-2">Giảm hành vi vị tha</h4>
+                            <p class="text-sm">Nghiên cứu trên thanh thiếu niên cho thấy sự loại trừ làm <strong>giảm
+                                    hành vi vị tha (prosocial behavior)</strong> và tăng các vấn đề hành vi (NIH).</p>
+                        </div>
+                        <div class="bg-white p-5 rounded-xl shadow-lg border-l-4 border-crimson">
+                            <h4 class="font-serif font-semibold text-crimson mb-2">Giảm hài lòng cuộc sống</h4>
+                            <p class="text-sm">Người Hồi giáo Mỹ trải qua mức độ kỳ thị tôn giáo cao cho biết
+                                <strong>hài lòng cuộc sống thấp hơn đáng kể</strong> (ResearchGate).
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="bg-gradient-to-br from-crimson/5 to-gold/5 p-6 rounded-xl border border-gold/20">
+                        <h4 class="font-serif font-semibold text-crimson mb-3">Hệ quả mục vụ</h4>
+                        <p class="leading-relaxed">
+                            Các số liệu này cho thấy sự loại trừ không chỉ là cảm giác mà có <strong>hậu quả đo lường
+                                được</strong>. Khi cộng đoàn loại trừ ai đó, họ đang gây tổn thương thực sự. Ngược lại,
+                            sự chào đón và yêu thương bằng hành động cụ thể có thể <em>chữa lành</em> những vết thương
+                            này đây là sứ mạng của cộng đoàn Kitô.
+                        </p>
+                    </div>
+                </section>
+
+                <!-- APA References -->
+                <section id="tham-khao" class="apa-references">
+                    <h3>📚 Tài Liệu Tham Khảo</h3>
+                    <div class="apa-reference-item">
+                        Francis. (2020). <em>Fratelli Tutti: On fraternity and social friendship</em>. Vatican Press.
+                    </div>
+                    <div class="apa-reference-item">
+                        Francis. (2016). <em>Amoris Laetitia: On love in the family</em>. Vatican Press.
+                    </div>
+                    <div class="apa-reference-item">
+                        Pew Research Center. (2023). <em>Religious "nones" in America: Who they are and what they
+                            believe</em>. Washington, DC.
+                    </div>
+                    <div class="apa-reference-item">
+                        Pew Research Center. (2021). <em>Divorce rates in Catholic-majority countries</em>. Washington,
+                        DC.
+                    </div>
+                    <div class="apa-reference-item">
+                        UNESCO. (2023). <em>Combating misinformation online: A global challenge</em>. Paris: UNESCO
+                        Publishing.
+                    </div>
+                    <div class="apa-reference-item">
+                        United Nations. (2023). <em>World migration report 2022</em>. Geneva: International Organization
+                        for Migration.
+                    </div>
+                    <div class="apa-reference-item">
+                        National Institutes of Health. (2023). Religious discrimination and socio-emotional adjustment
+                        in youth. <em>NIH Research Database</em>.
+                    </div>
+                    <div class="apa-reference-item">
+                        University of Michigan. (2022). Religious discrimination and mental health outcomes. <em>Social
+                            Work Research</em>.
+                    </div>
+                </section>
+
+                <!-- Navigation -->
+                <div class="flex justify-between items-center mt-12 pt-8 border-t border-gold/20">
+                    <a href="viet-nam.html"
+                        class="flex items-center gap-2 text-charcoal/70 hover:text-crimson transition"><span>←</span>
+                        Phần II: Việt Nam</a>
+                    <a href="gap-go.html"
+                        class="flex items-center gap-2 bg-crimson text-white px-5 py-2 rounded-lg hover:bg-crimson/90 transition">Phần
+                        IV: Gặp Gỡ <span>→</span></a>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-charcoal text-white py-12 mt-12">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <p class="font-serif text-lg md:text-xl italic text-white/90 leading-relaxed">
+                "Không có người ngoài cuộc trong Vương quốc của Thiên Chúa, chỉ có những người anh em mà chúng ta chưa
+                kịp nhận ra."
+            </p>
+            <div class="mt-8 pt-6 border-t border-white/10 text-sm text-white/60">
+                © 2026 | Đức Tin và Người Ngoài Cuộc
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
